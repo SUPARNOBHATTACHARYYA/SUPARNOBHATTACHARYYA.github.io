@@ -108,3 +108,71 @@ function closeModal(event) {
   }
 }
 </script>
+
+<!-- FIRST-VISIT SCIKIT-ROM PROMO DIALOG -->
+<dialog id="scikitrom-promo-dialog" class="promo-dialog" closedby="any" aria-labelledby="scikitrom-promo-title">
+  <div class="promo-dialog-body">
+    <div class="promo-header-row">
+      <p class="promo-kicker">New Publication &middot; Computer Applications in Engineering Education</p>
+      <form method="dialog">
+        <button type="submit" class="promo-close" aria-label="Close popup">&times;</button>
+      </form>
+    </div>
+    <img src="images/scikitrom.png" alt="scikit-rom logo" class="promo-logo">
+    <h1 id="scikitrom-promo-title" class="promo-title">scikit-rom: Open-Source Python Platform for Reduced-Order Modeling</h1>
+    <p class="promo-desc">An open-source Python platform built on scikit-fem for transparent, notebook-friendly projection-based reduced-order modeling and hyper-reduction.</p>
+    <video id="promoVideo" class="promo-video" src="videos/studio_mwe.mp4" autoplay muted loop playsinline controls></video>
+    <div class="promo-actions">
+      <a href="publications/scikitrom.html" class="btn-custom" autofocus>Read Paper &rarr;</a>
+      <form method="dialog">
+        <button type="submit" class="promo-dismiss">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const dialog = document.getElementById('scikitrom-promo-dialog');
+  const promoVideo = document.getElementById('promoVideo');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+
+  const PROMO_KEY = 'scikitrom_promo_seen_v1';
+  let seen = false;
+  try {
+    seen = localStorage.getItem(PROMO_KEY) === '1';
+  } catch {}
+
+  if (!seen) {
+    try {
+      localStorage.setItem(PROMO_KEY, '1');
+    } catch {}
+    dialog.showModal();
+  }
+
+  dialog.addEventListener('close', () => {
+    dialog.returnValue = '';
+    if (promoVideo) promoVideo.pause();
+  });
+
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    let pointerDownOutside = false;
+    const isOutside = (e) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    dialog.addEventListener('pointerdown', (e) => {
+      pointerDownOutside = e.target === dialog && isOutside(e);
+    });
+    dialog.addEventListener('pointerup', (e) => {
+      const shouldClose = pointerDownOutside && e.target === dialog && isOutside(e);
+      pointerDownOutside = false;
+      if (shouldClose) dialog.close();
+    });
+    dialog.addEventListener('pointercancel', () => {
+      pointerDownOutside = false;
+    });
+  }
+});
+</script>
+```

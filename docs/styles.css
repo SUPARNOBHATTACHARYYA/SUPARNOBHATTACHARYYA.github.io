@@ -1245,5 +1245,176 @@ h1, h2, h3, h4, h5, h6, ul, ol {
   color: #800000;
 }
 
+/* =========================================================
+   FIRST-VISIT PUBLICATION PROMO DIALOG
+   ========================================================= */
+#scikitrom-promo-dialog {
+  width: min(680px, calc(100vw - 2rem));
+  max-height: 90dvh;
+  overflow-y: auto;
+  margin: auto;
+  padding: 0;
+  border: 1px solid rgba(80, 0, 0, 0.22);
+  border-top: 4px solid #800000;
+  border-radius: 10px;
+  background-color: #fcfbf7;
+  color: #2b2119;
+  box-shadow: 0 24px 60px rgba(20, 12, 14, 0.35);
+}
+
+#scikitrom-promo-dialog[open] {
+  transition: opacity 200ms ease, transform 200ms ease;
+}
+
+@starting-style {
+  #scikitrom-promo-dialog[open] {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+#scikitrom-promo-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+#scikitrom-promo-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(20, 12, 14, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+.promo-dialog-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.4rem 1.6rem 1.5rem;
+}
+
+.promo-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.promo-kicker {
+  margin: 0;
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #800000;
+  text-align: left;
+}
+
+.promo-close {
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: -0.25rem -0.25rem 0 0;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: #5a4a42;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.promo-close:hover {
+  background-color: rgba(128, 0, 0, 0.08);
+  color: #500000;
+}
+
+.promo-logo {
+  display: block;
+  width: min(210px, 55%);
+  height: auto;
+  margin: 0.15rem auto 0.25rem;
+  padding: 0.35rem 0.6rem;
+  background-color: #ffffff;
+  border: 1px solid rgba(80, 0, 0, 0.12);
+  border-radius: 6px;
+}
+
+.promo-title {
+  margin: 0;
+  font-family: 'Roboto Slab', Helvetica, Arial, sans-serif;
+  font-size: clamp(1.15rem, 2.2vw, 1.4rem);
+  font-weight: 700;
+  line-height: 1.3;
+  color: #2b2119;
+  text-align: left !important;
+}
+
+.promo-desc {
+  margin: 0;
+  font-family: 'Lora', Helvetica, Arial, sans-serif;
+  font-size: 0.96rem;
+  line-height: 1.5;
+  color: #463930;
+  text-align: left;
+}
+
+.promo-video {
+  width: 100%;
+  max-height: 360px;
+  display: block;
+  margin-top: 0.15rem;
+  border: 1px solid rgba(80, 0, 0, 0.2);
+  border-radius: 6px;
+  background-color: #140c0e;
+}
+
+.promo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.promo-dialog .btn-custom:hover {
+  color: #ffffff;
+}
+
+.promo-dismiss {
+  padding: 10px 18px;
+  border: 1px solid rgba(80, 0, 0, 0.3);
+  border-radius: 8px;
+  background-color: #fffefa;
+  color: #500000;
+  font-family: 'Lora', Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.promo-dismiss:hover {
+  background-color: rgba(128, 0, 0, 0.06);
+  border-color: #800000;
+}
+
+#scikitrom-promo-dialog :is(a, button, video):focus-visible {
+  outline: 2px solid #800000;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #scikitrom-promo-dialog[open],
+  .promo-close,
+  .promo-dismiss {
+    transition: none;
+  }
+}
+
 
 

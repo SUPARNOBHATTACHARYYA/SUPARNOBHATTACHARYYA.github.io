@@ -1,0 +1,26 @@
+---
+title: "scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model"
+format:
+  html:
+    css: styles.css
+    toc: false
+    page-layout: article
+resources:
+  - ../videos/studio_mwe.mp4
+---
+
+
+![](../images/scikitrom.png){width="45%" fig-align="center" fig-alt="scikit-rom logo" style="margin-bottom: 1.5rem;"}
+
+<video src="../videos/studio_mwe.mp4" width="800px" height="500px" style="border: 1.5px solid #fff; margin-bottom: 30px;" autoplay muted loop playsinline></video>
+
+### Abstract
+
+Projection-based reduced-order model (ROM) is widely adopted to accelerate computationally intensive, parameterized engineering simulations. However, most existing software obscures the multi-stage ROM workflow, encompassing snapshot generation, POD basis computation, Galerkin projection, offline–online decomposition, hyper-reduction, and error analysis, either behind high-level abstractions or within compiled solver infrastructures, making inspection and modification difficult. This paper introduces scikit-rom, an open-source Python package that fully implements the intrusive ROM workflow in a transparent, notebook-friendly format. Built atop the lightweight finite element library scikit-fem, scikit-rom offers modular problem templates, tools for snapshot generation, reduced-basis construction, assembly of elementwise reduced operators, online ROM solution, multiple hyper-reduction techniques (Discrete Empirical Interpolation Method, Energy-Conserving Sampling and Weighting, and Empirical Cubature Method), as well as integrated error reporting—all within a unified workflow. Four illustrative examples are provided—covering both linear and nonlinear, static and transient, heat transfer and solid mechanics problems—to demonstrate the workflow; Galerkin ROM results are benchmarked against libROM/pylibROM and a separate MFEM discretization. With every step exposed as readable Python code, the library is well suited both for research prototyping and for graduate-level teaching in model reduction. The project is developed openly, with source and examples at **github.com/suparnob100/scikit-rom** and documentation at **scikitrom.github.io**.
+
+
+<!-- ------------------------------------------------------------------------ -->
+
+<!-- ### Article PDF -->
+
+<!-- <iframe src="99-Line FEM.pdf" width="100%" height="800px" style="border: 1px solid #ddd;"></iframe> -->

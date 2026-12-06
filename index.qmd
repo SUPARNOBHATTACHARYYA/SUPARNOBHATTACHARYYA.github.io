@@ -4,6 +4,9 @@ format:
     css: styles.css
     toc: false
     page-layout: article
+resources:
+  - videos/studio_mwe.mp4
+  - images/scikitrom.png
 ---
 
 <!-- HIRING ALERT BUTTON (Forced Center) -->
@@ -121,7 +124,7 @@ function closeModal(event) {
     <img src="images/scikitrom.png" alt="scikit-rom logo" class="promo-logo">
     <h1 id="scikitrom-promo-title" class="promo-title">scikit-rom: Open-Source Python Platform for Reduced-Order Modeling</h1>
     <p class="promo-desc">An open-source Python platform built on scikit-fem for transparent, notebook-friendly projection-based reduced-order modeling and hyper-reduction.</p>
-    <video id="promoVideo" class="promo-video" src="videos/studio_mwe.mp4" autoplay muted loop playsinline controls></video>
+    <video id="promoVideo" class="promo-video" src="videos/studio_mwe.mp4" autoplay muted loop playsinline controls preload="none"></video>
     <div class="promo-actions">
       <a href="publications/scikitrom.html" class="btn-custom" autofocus>Read Paper &rarr;</a>
       <form method="dialog">
@@ -148,6 +151,10 @@ document.addEventListener('DOMContentLoaded', () => {
       localStorage.setItem(PROMO_KEY, '1');
     } catch {}
     dialog.showModal();
+    if (promoVideo) {
+      promoVideo.muted = true;
+      promoVideo.play().catch(() => {});
+    }
   }
 
   dialog.addEventListener('close', () => {

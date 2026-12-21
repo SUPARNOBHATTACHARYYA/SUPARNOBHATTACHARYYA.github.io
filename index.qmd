@@ -6,6 +6,8 @@ format:
     page-layout: article
 resources:
   - videos/studio_mwe.mp4
+  - videos/99-line.mp4
+  - videos/metamat_demo_4min.mp4
   - images/scikitrom.png
 ---
 

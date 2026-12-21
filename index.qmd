@@ -18,6 +18,11 @@ resources:
 
 ![](images/home/D3_logo.png){width=30% height=50% fig-align="center"}
 
+<!-- SCIKIT-ROM DEMO VIDEO (same width as the two videos below) -->
+::: {.column-body style="margin-bottom: 20px;"}
+<video src="videos/studio_mwe.mp4" style="width: 100%; display: block; border: 1.5px solid #800000;" autoplay muted loop playsinline></video>
+:::
+
 <!-- TEXT-WIDTH VIDEO CONTAINER -->
 ::: {.column-body style="display: flex; justify-content: space-between; margin-bottom: 40px;"}
 

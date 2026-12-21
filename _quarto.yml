@@ -33,7 +33,9 @@ website:
           <img src="https://www.flagcounter.me/gma/" alt="Flag Counter" style="border:0; height: 100px; margin-bottom: 2px;">
         </a><br>
         <br>
-        <span style="font-size: 1em; opacity: 1;">Developed by: Amiya Biswas</span>
+        <span style="font-size: 1em; display: inline-flex; align-items: center; gap: 6px;">Webmaster:
+          <a href="https://edunirbhar.pages.dev/" aria-label="EduNirbhar"><img src="/images/edunirbhar.png" alt="EduNirbhar" style="height: 30px; filter: brightness(0) invert(1); vertical-align: middle;"></a>
+        </span>
       </div>
       
       

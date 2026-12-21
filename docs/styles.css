@@ -1423,3 +1423,23 @@ h1, h2, h3, h4, h5, h6, ul, ol {
 
 
 
+
+/* Homepage video captions */
+.video-title {
+  margin: 0 0 0.15rem;
+  font-weight: 700;
+  color: #800000;
+  text-align: center;
+}
+.video-desc {
+  margin: 0 0 0.5rem;
+  font-size: 0.92rem;
+  text-align: left;
+}
+
+/* Border on a wrapper: a border on <video> itself can be painted over at fractional zoom */
+.video-frame {
+  width: 100%;
+  border: 2px solid #800000;
+  line-height: 0;
+}

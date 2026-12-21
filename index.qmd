@@ -22,17 +22,22 @@ resources:
 
 <!-- SCIKIT-ROM DEMO VIDEO (same width as the two videos below) -->
 ::: {.column-body style="margin-bottom: 20px;"}
-<video src="videos/studio_mwe.mp4" style="width: 100%; display: block; border: 1.5px solid #800000;" autoplay muted loop playsinline></video>
+<p class="video-title">Scikitrom</p>
+<p class="video-desc">An open-source Python platform built on scikit-fem for transparent, notebook-friendly projection-based reduced-order modeling and hyper-reduction.</p>
+<div class="video-frame"><video src="videos/studio_mwe.mp4" style="width: 100%; display: block;" autoplay muted loop playsinline></video></div>
+:::
+
+<!-- METAMAT TITLE AND DESCRIPTION -->
+::: {.column-body}
+<p class="video-title">Metamat</p>
+<p class="video-desc">Metamat: Design and optimization of beam based mechanical metamaterials</p>
 :::
 
 <!-- TEXT-WIDTH VIDEO CONTAINER -->
 ::: {.column-body style="display: flex; justify-content: space-between; margin-bottom: 40px;"}
 
-<!-- Video 1 (Speed: 1x) -->
-<video src="videos/99-line.mp4" class="clickable-video" style="width: 48.5%; border: 1.5px solid #800000;" autoplay muted loop playsinline onloadedmetadata="this.playbackRate = 1;" onclick="openModal('videos/99-line.mp4', 1)"></video>
-
 <!-- Video 2 (Speed: 4x) -->
-<video src="videos/metamat_demo_4min.mp4" class="clickable-video" style="width: 48.5%; border: 1.5px solid #800000;" autoplay muted loop playsinline onloadedmetadata="this.playbackRate = 4;" onclick="openModal('videos/metamat_demo_4min.mp4', 4)"></video>
+<div class="video-frame"><video src="videos/metamat_demo_4min.mp4" class="clickable-video" style="width: 100%; display: block;" autoplay muted loop playsinline onloadedmetadata="this.playbackRate = 4;" onclick="openModal('videos/metamat_demo_4min.mp4', 4)"></video></div>
 
 :::
 

@@ -24,7 +24,7 @@ resources:
 ::: {.column-body style="margin-bottom: 20px;"}
 <p class="video-title">Scikitrom</p>
 <p class="video-desc">An open-source Python platform built on scikit-fem for transparent, notebook-friendly projection-based reduced-order modeling and hyper-reduction.</p>
-<div class="video-frame"><video src="videos/studio_mwe.mp4" style="width: 100%; display: block;" autoplay muted loop playsinline></video></div>
+<div class="video-frame"><video src="videos/studio_mwe.mp4" class="clickable-video" style="width: 100%; display: block;" autoplay muted loop playsinline onclick="openModal('videos/studio_mwe.mp4', 1)"></video></div>
 :::
 
 <!-- METAMAT TITLE AND DESCRIPTION -->

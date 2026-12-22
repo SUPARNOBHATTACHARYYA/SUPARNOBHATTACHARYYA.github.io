@@ -1,4 +1,6 @@
 ---
+pagetitle: "Media Coverage"
+description-meta: "Media coverage of Suparno Bhattacharyya, including the AIMS-META seed grant from the Texas A&M Institute of Data Science."
 format:
   html:
     theme:
@@ -18,7 +20,7 @@ format:
 :::
 
 ::: {.list-item-spaced}
-[![AIMS-META Seed Grant Awardees](images/SPAICD.jpg)](https://tamids.tamu.edu/2025/01/06/2024-spaicd-recipients/){target="_blank"}
+[![AIMS-META Seed Grant Awardees](images/SPAICD.jpg){fig-alt="2024 awardees of the Texas A&M Seed Program for AI, Computing, and Data Science"}](https://tamids.tamu.edu/2025/01/06/2024-spaicd-recipients/){target="_blank"}
 :::
 
 

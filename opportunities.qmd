@@ -1,4 +1,6 @@
 ---
+pagetitle: "PhD, MTech, and Research Opportunities"
+description-meta: "Open positions at the D-cubed Lab, IIT (ISM) Dhanbad, for students interested in computational mechanics, topology optimization, and data-driven modeling."
 format:
   html:
     theme:

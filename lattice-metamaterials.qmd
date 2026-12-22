@@ -1,4 +1,6 @@
 ---
+pagetitle: "Lattice Metamaterials Research"
+description-meta: "AIMS-META: research on AI-enhanced design of manufacturability-aware, symmetry-driven lattice metamaterials with enhanced mechanical performance."
 format:
   html:
     theme:

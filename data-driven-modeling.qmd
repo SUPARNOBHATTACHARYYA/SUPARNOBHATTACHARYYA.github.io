@@ -1,4 +1,6 @@
 ---
+pagetitle: "Data-Driven Modeling of Dynamical and Parametric Systems"
+description-meta: "Research on data-driven modeling of dynamical and parametric systems at the D-cubed Lab, IIT (ISM) Dhanbad."
 format:
   html:
     theme:

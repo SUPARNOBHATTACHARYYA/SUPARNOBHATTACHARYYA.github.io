@@ -1,4 +1,6 @@
 ---
+pagetitle: "Why Learn Research Methodology?"
+description-meta: "Lecture slides: Why Learn Research Methodology. From Research Methodology and Statistics (NMEC595) by Suparno Bhattacharyya, IIT (ISM) Dhanbad."
 sidebar: course-rm
 format: 
   html:

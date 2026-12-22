@@ -1,4 +1,7 @@
 ---
+pagetitle: "Suparno Bhattacharyya | D-cubed Lab, IIT (ISM) Dhanbad"
+description-meta: "Dr. Suparno Bhattacharyya leads the D-cubed Lab at IIT (ISM) Dhanbad, working on reduced-order modeling, computational mechanics, and data-driven modeling."
+title-prefix: "Suparno Bhattacharyya | D-cubed Lab, IIT (ISM) Dhanbad" # same as pagetitle, so Quarto does not append the site name
 format:
   html:
     css: styles.css
@@ -18,7 +21,7 @@ resources:
 
 # About D-cubed Lab {.center-heading}
 
-![](images/home/D3_logo.png){width=30% height=50% fig-align="center"}
+![](images/home/D3_logo.png){fig-alt="D-cubed Lab logo: data-driven modeling, digital twin, design" width=30% height=50% fig-align="center"}
 
 <!-- SCIKIT-ROM DEMO VIDEO (same width as the two videos below) -->
 ::: {.column-body style="margin-bottom: 20px;"}
@@ -46,7 +49,7 @@ At the D-cubed Lab, we investigate and develop efficient modeling techniques for
 
 A core theme of our work is the development of **intrusive and nonintrusive data-driven methods** that retain physical accuracy while enabling significant computational speed-ups. These tools are critical for simulating nonlinear, multiphysics phenomena efficiently—whether in structural dynamics, materials design, or energy systems.
 
-![](images/home_banner.jpg){width="100%" style="margin: 40px auto;"}
+![](images/home_banner.jpg){fig-alt="Overview of D-cubed Lab research: lattice metamaterials, experimental solid mechanics, and data-driven modeling of dynamical and parametric systems" width="100%" style="margin: 40px auto;"}
 
 Our contributions span:
 
@@ -62,25 +65,25 @@ As a natural extension, we are increasingly applying these methods to support **
 
 Our long-term goal is to push the limits of simulation-driven design, combining physics, computation, and data to tackle emerging challenges in modern engineering.
 
-![](profile.jpg){.profile-circle}
+![](profile.jpg){fig-alt="Portrait of Dr. Suparno Bhattacharyya" .profile-circle}
 
-# About Me {.center-heading}
+## About Me {.center-heading .no-anchor}
 
 I am Dr. Suparno Bhattacharyya, Assistant Professor in the Department of Mechanical Engineering at IIT (ISM) Dhanbad. I hold a B.E. in Mechanical Engineering from Jadavpur University and an M.Tech. in Mechanical Engineering (Solid Mechanics) from IIT Kanpur, followed by a Ph.D. in Engineering Science and Mechanics from The Pennsylvania State University. Prior to my current appointment, I expanded my research experience as a Postdoctoral Scholar at Clemson University and an Assistant Research Scientist at the Digital Twin Lab at Texas A&M University.
 
 My research centers on computational solid mechanics and data-driven modeling, with recent work on hyper-reduced order models for digital twin applications. Previous projects include vibro-impact modeling, topology optimization of lattice structures, and reduced-order strategies for systems under non-smooth loading. My master’s research focused on experimental characterization of structural damping in metals. More broadly, I work on reduced-order modeling, finite element analysis, computational mechanics, and nonlinear dynamics, supported by programming expertise in MATLAB, Mathematica, and Python.
 
 ::: {.logo-container-spread}
-![](images/home/JU_logo.png)
-![](images/home/IITK_logo.png)
-![](images/home/Penn_logo.png)
-![](images/home/Clemson_logo.png)
-![](images/home/TAMU_logo.png)
+![](images/home/JU_logo.png){fig-alt="Jadavpur University logo"}
+![](images/home/IITK_logo.png){fig-alt="IIT Kanpur logo"}
+![](images/home/Penn_logo.png){fig-alt="The Pennsylvania State University logo"}
+![](images/home/Clemson_logo.png){fig-alt="Clemson University logo"}
+![](images/home/TAMU_logo.png){fig-alt="Texas A&M University logo"}
 :::
 
 <!-- BOTTOM ROW: IIT Dhanbad Logo centered -->
 ::: {.logo-container-center}
-![](images/home/ISM_logo.png){style="max-width: 250px; max-height: 200px;"}
+![](images/home/ISM_logo.png){fig-alt="IIT (ISM) Dhanbad logo" style="max-width: 250px; max-height: 200px;"}
 :::
 
 ::: {.button-container}
@@ -135,7 +138,7 @@ function closeModal(event) {
       </form>
     </div>
     <img src="images/scikitrom.png" alt="scikit-rom logo" class="promo-logo">
-    <h1 id="scikitrom-promo-title" class="promo-title">scikit-rom: Open-Source Python Platform for Reduced-Order Modeling</h1>
+    <p id="scikitrom-promo-title" class="promo-title">scikit-rom: Open-Source Python Platform for Reduced-Order Modeling</p>
     <p class="promo-desc">An open-source Python platform built on scikit-fem for transparent, notebook-friendly projection-based reduced-order modeling and hyper-reduction.</p>
     <video id="promoVideo" class="promo-video" src="videos/studio_mwe.mp4" autoplay muted loop playsinline controls preload="none"></video>
     <div class="promo-actions">

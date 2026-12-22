@@ -1,4 +1,6 @@
 ---
+pagetitle: "Measurement and Scaling Techniques"
+description-meta: "Lecture slides: Measurement and Scaling Techniques. From Research Methodology and Statistics (NMEC595) by Suparno Bhattacharyya, IIT (ISM) Dhanbad."
 sidebar: course-rm
 format: 
   html:

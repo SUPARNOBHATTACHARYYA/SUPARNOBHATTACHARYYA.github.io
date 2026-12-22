@@ -1,4 +1,6 @@
 ---
+pagetitle: "Research Overview"
+description-meta: "Overview of research at the D-cubed Lab, IIT (ISM) Dhanbad, on mechanics and data-driven modeling of engineering systems."
 format:
   html:
     theme:

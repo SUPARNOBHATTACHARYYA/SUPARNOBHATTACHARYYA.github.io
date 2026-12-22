@@ -1,4 +1,6 @@
 ---
+pagetitle: "Tabulation, Central Tendency, and Dispersion"
+description-meta: "Lecture slides: Tabulation, Central Tendency, and Dispersion. From Research Methodology and Statistics (NMEC595) by Suparno Bhattacharyya, IIT (ISM) Dhanbad."
 sidebar: course-rm
 format: 
   html:

@@ -1,4 +1,5 @@
 ---
+description-meta: "A dynamic topology optimization framework for designing printable 2D lattice metamaterials with specified dynamic properties, using a complementary-energy formulation."
 title: "Efficient dynamic topology optimization of 2D metamaterials based on complementary-energy formulation"
 format:
   html:
@@ -7,8 +8,8 @@ format:
     page-layout: article
 ---
 
-![](efficient_dynamic_1.png)
-![](efficient_dynamic_2.png)
+![](efficient_dynamic_1.png){fig-alt="Optimized lattice designs with 12 and 24 unit cells per layer in 2 and 4 layers"}
+![](efficient_dynamic_2.png){fig-alt="Natural frequencies of the lattices before and after optimization, showing wider band gaps"}
 
 ------------------------------------------------------------------------
 

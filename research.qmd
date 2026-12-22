@@ -1,4 +1,6 @@
 ---
+pagetitle: "Research Areas"
+description-meta: "Research areas of the D-cubed Lab at IIT (ISM) Dhanbad: data-driven modeling of dynamical and parametric systems, digital twins, and lattice metamaterials."
 format:
   html:
     theme:

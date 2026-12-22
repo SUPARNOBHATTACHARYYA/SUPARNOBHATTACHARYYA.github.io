@@ -1,4 +1,5 @@
 ---
+description-meta: "Abstract and demo video for scikit-rom, an open-source Python platform for projection-based reduced-order modeling of finite-element simulations."
 title: "scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model"
 format:
   html:

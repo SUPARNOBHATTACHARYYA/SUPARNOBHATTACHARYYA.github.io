@@ -1,4 +1,5 @@
 ---
+description-meta: "Experimental use of the energy closure criterion to estimate the dimension of POD reduced order models of a kicked Euler-Bernoulli beam."
 title: "Experimental Implementation of Energy Closure Analysis for Reduced Order Modeling"
 format:
   html:
@@ -7,7 +8,7 @@ format:
     page-layout: article
 ---
 
-![](experimental_implementation.png)
+![](experimental_implementation.png){fig-alt="Experimental workflow: measure beam displacement, estimate velocity, and select the ROM dimension from the energy balance error"}
 *Schematic of the experimental setup used for the simulations in this article, showing the data collection and analysis used to estimate the dimension of a ROM of a kicked Euler–Bernoulli beam*
 
 ------------------------------------------------------------------------

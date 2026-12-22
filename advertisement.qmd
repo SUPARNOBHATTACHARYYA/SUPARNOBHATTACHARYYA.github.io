@@ -1,4 +1,6 @@
 ---
+pagetitle: "Junior Research Fellow (JRF) Position"
+description-meta: "Junior Research Fellow position on the ANRF-ECRG project π-DUST, physics-informed data-driven modeling for structural twins, at IIT (ISM) Dhanbad."
 format:
   html:
     css: styles.css
@@ -77,5 +79,5 @@ Create a single folder containing the following documents in PDF format: Biodata
 
 
 ::: {.button-container}
-<a href="home.qmd" class="btn-custom">Home →</a>
+<a href="index.qmd" class="btn-custom">Home →</a>
 :::

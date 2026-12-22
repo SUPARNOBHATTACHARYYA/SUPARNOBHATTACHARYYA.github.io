@@ -1,4 +1,6 @@
 ---
+pagetitle: "Digital Twin Research"
+description-meta: "Research on physics-informed, data-driven model reduction of high-dimensional mechanical systems for digital twins at the D-cubed Lab, IIT (ISM) Dhanbad."
 format:
   html:
     theme:

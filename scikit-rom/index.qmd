@@ -98,6 +98,19 @@ pip install "git+https://github.com/suparnob100/scikit-rom@v1.0.0-beta"
 
 The [scikit-rom GitHub repository](https://github.com/suparnob100/scikit-rom) contains the source code and example notebooks. The [v1 documentation](https://scikitrom.github.io/v1/) covers the paper release, and the [scikit-rom documentation site](https://scikitrom.github.io/) covers the current release.
 
+### Tutorial Video
+
+This three-minute tutorial from the v1 documentation shows how to code up your own problem in scikit-rom.
+
+```{=html}
+<figure class="paper-figure">
+<div class="ratio ratio-16x9">
+<iframe src="https://www.youtube-nocookie.com/embed/zvUlaBeBRBw" title="scikit-rom tutorial: Getting started, coding up your problem" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<figcaption>Getting started with scikit-rom: coding up your problem. <a href="https://www.youtube.com/watch?v=zvUlaBeBRBw">Watch on YouTube</a>.</figcaption>
+</figure>
+```
+
 ## Frequently Asked Questions
 
 ### What is scikit-rom?

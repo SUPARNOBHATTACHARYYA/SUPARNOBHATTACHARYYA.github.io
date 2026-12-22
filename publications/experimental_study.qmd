@@ -1,4 +1,5 @@
 ---
+description-meta: "An experimental study of damping in slender aluminum rods that compares plain rods, knurled rods, and rods wrapped with viscoelastic tape."
 title: "Experimental study of damping enhancement in aluminium rods by knurling"
 format:
   html:
@@ -7,10 +8,10 @@ format:
     page-layout: article
 ---
 
-![](experimental_study_1.png)
-![](experimental_study_2.png)
-![](experimental_study_3.png)
-![](experimental_study_4.png)
+![](experimental_study_1.png){fig-alt="Distribution of damping values for plain, knurled, and viscoelastic-wrapped aluminum rods"}
+![](experimental_study_2.png){fig-alt="Photograph of the plain aluminum rod"}
+![](experimental_study_3.png){fig-alt="Photograph of the knurled aluminum rod with an inset of the knurled texture"}
+![](experimental_study_4.png){fig-alt="Photograph of the aluminum rod partially wrapped with viscoelastic tape"}
 
 ------------------------------------------------------------------------
 

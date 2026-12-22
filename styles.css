@@ -1470,3 +1470,9 @@ h1, h2, h3, h4, h5, h6, ul, ol {
   width: 100%;
   height: auto;
 }
+
+/* Homepage section heading: an h2 that looks like the h1 above it */
+h2.center-heading {
+  font-size: 2rem;
+  border-bottom: none;
+}

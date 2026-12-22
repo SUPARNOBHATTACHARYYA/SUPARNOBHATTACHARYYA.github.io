@@ -1,4 +1,6 @@
 ---
+pagetitle: "News"
+description-meta: "News from the D-cubed Lab at IIT (ISM) Dhanbad, including accepted papers, conference presentations, and announcements."
 format:
   html:
     css: styles.css
@@ -107,5 +109,5 @@ This is a joint effort by Varsha Dodda (Indian Institute of Technology Indore), 
 
 
 ::: {.button-container}
-<a href="home.qmd" class="btn-custom">Home →</a>
+<a href="index.qmd" class="btn-custom">Home →</a>
 :::

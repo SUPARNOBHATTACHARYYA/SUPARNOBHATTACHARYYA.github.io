@@ -1,4 +1,5 @@
 ---
+description-meta: "Journal articles, preprints, and conference papers by Suparno Bhattacharyya on reduced-order modeling, hyper-reduction, metamaterials, and structural dynamics."
 title: "Publications"
 format:
   html:

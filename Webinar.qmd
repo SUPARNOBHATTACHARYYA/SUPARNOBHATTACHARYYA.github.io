@@ -1,4 +1,6 @@
 ---
+pagetitle: "D²MS² Webinar Series"
+description-meta: "D²MS² is a monthly virtual seminar series on data-driven modeling and simulation of mechanical systems, hosted by Mechanical Engineering at IIT (ISM) Dhanbad."
 format: 
   html:
     theme:
@@ -54,7 +56,7 @@ We explore the frontiers of data-informed and physics-based modeling for mechani
 <!-- ============ BANNER 1: IMAGE ============ -->
 
 ::: banner-container
-![](images/Banner_1.jpg){.banner-img}
+![](images/Banner_1.jpg){fig-alt="D²MS² webinar banner: Prof. Sid Kumar" .banner-img}
 :::
 
 ## 🎙️ Upcoming Talk {.text-center .mt-4}
@@ -69,7 +71,7 @@ We explore the frontiers of data-informed and physics-based modeling for mechani
 ::::::::: grid
 :::: {.g-col-12 .g-col-md-3 .speaker-column}
 ::: speaker-profile
-![](images/Speaker_5.png){.speaker-img}
+![](images/Speaker_5.png){fig-alt="Portrait of Prof. Sid Kumar" .speaker-img}
 
 **Prof. Sid Kumar**
 :::
@@ -100,7 +102,7 @@ Neural constitutive models (NCMs) are emerging as a powerful alternative to trad
 ::::::::::::
 
 ::: banner-container
-![](images/Banner_6.jpg){.banner-img}
+![](images/Banner_6.jpg){fig-alt="D²MS² webinar banner: Prof. Olga Fink" .banner-img}
 :::
 
 
@@ -115,7 +117,7 @@ Neural constitutive models (NCMs) are emerging as a powerful alternative to trad
 ::::::::: grid
 :::: {.g-col-12 .g-col-md-3 .speaker-column}
 ::: speaker-profile
-![](images/Speaker_4.jpg){.speaker-img}
+![](images/Speaker_4.jpg){fig-alt="Portrait of Prof. Olga Fink" .speaker-img}
 
 **Prof. Olga Fink**
 :::
@@ -146,7 +148,7 @@ Deep learning has become an essential tool in many engineering applications. How
 ::::::::::::
 
 ::: banner-container
-![](images/Banner_5.jpg){.banner-img}
+![](images/Banner_5.jpg){fig-alt="D²MS² webinar banner: Dr. Shruti Motiwale" .banner-img}
 :::
 
 :::::::::::: {.card .border-primary .mb-4}
@@ -158,7 +160,7 @@ Deep learning has become an essential tool in many engineering applications. How
 ::::::::: grid
 :::: {.g-col-12 .g-col-md-3 .speaker-column}
 ::: speaker-profile
-![](images/Speaker_3.png){.speaker-img}
+![](images/Speaker_3.png){fig-alt="Portrait of Dr. Shruti Motiwale" .speaker-img}
 
 **Dr. Shruti Motiwale**
 :::
@@ -189,7 +191,7 @@ We present a high-speed, high-fidelity computational modeling approach for cardi
 ::::::::::::
 
 ::: banner-container
-![](images/Banner_4.jpg){.banner-img}
+![](images/Banner_4.jpg){fig-alt="D²MS² webinar banner: Prof. Ashesh Chattopadhyay" .banner-img}
 :::
 
 :::::::::::: {.card .border-primary .mb-4}
@@ -201,7 +203,7 @@ We present a high-speed, high-fidelity computational modeling approach for cardi
 ::::::::: grid
 :::: {.g-col-12 .g-col-md-3 .speaker-column}
 ::: speaker-profile
-![](images/Speaker_2.jfif){.speaker-img}
+![](images/Speaker_2.jfif){fig-alt="Portrait of Prof. Ashesh Chattopadhyay" .speaker-img}
 
 **Prof. Ashesh Chattopadhyay**
 :::
@@ -232,7 +234,7 @@ This talk presents a theory-driven view of AI for Science, focusing on how stabi
 ::::::::::::
 
 ::: banner-container
-![](images/Banner_3.jpg){.banner-img}
+![](images/Banner_3.jpg){fig-alt="D²MS² webinar banner: Dr. Payel Mukhopadhyay" .banner-img}
 :::
 
 :::::::::::: {.card .border-primary .mb-4}
@@ -244,7 +246,7 @@ This talk presents a theory-driven view of AI for Science, focusing on how stabi
 ::::::::: grid
 :::: {.g-col-12 .g-col-md-3 .speaker-column}
 ::: speaker-profile
-![](images/Speaker.jfif){.speaker-img}
+![](images/Speaker.jfif){fig-alt="Portrait of Dr. Payel Mukhopadhyay" .speaker-img}
 
 **Dr. Payel Mukhopadhyay**\
 *Assistant Research Professor*\
@@ -275,7 +277,7 @@ Foundation models have transformed machine learning for language and vision, but
 ::::::::::::
 
 ::: banner-container
-![](images/Banner_2.jpg){.banner-img}
+![](images/Banner_2.jpg){fig-alt="D²MS² webinar banner: Dr. Suparno Bhattacharyya and Dr. Antarip Poddar" .banner-img}
 :::
 
 ## 👥 Organizers {.text-center .mt-4}

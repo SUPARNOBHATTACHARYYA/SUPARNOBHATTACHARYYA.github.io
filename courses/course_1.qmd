@@ -1,4 +1,6 @@
 ---
+pagetitle: "MATLAB Lecture Materials"
+description-meta: "Lecture slides on MATLAB from courses taught by Suparno Bhattacharyya at IIT (ISM) Dhanbad."
 sidebar: teaching   # use the collapsible teaching sidebar
 format: 
   html:

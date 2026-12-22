@@ -1,4 +1,6 @@
 ---
+pagetitle: "Lab Group"
+description-meta: "Members of the D-cubed Lab at IIT (ISM) Dhanbad and their projects on metamaterials, generative AI for design, neural control, and flutter control."
 format: 
   html:
     theme:
@@ -19,7 +21,7 @@ format:
 <!-- To add a new Candidates, copy one of these blocks -->
 
 ::: {.g-col .collaborator-card}
-![](/images/intern_1.jpg)
+![](/images/intern_1.jpg){fig-alt="Sri Varsha Dodda"}
 
 **Sri Varsha Dodda**, IIT Indore
 
@@ -38,7 +40,7 @@ Time-series transformer models for predicting Green House Gas Emission
 <!-- To add a new Candidates, copy one of these blocks -->
 
 ::: {.g-col .collaborator-card}
-![](/images/Ug_1.jpg)
+![](/images/Ug_1.jpg){fig-alt="Divansh"}
 
 **Divansh**, IIT(ISM) Dhanbad
 
@@ -47,7 +49,7 @@ Vibration isolation with Metamaterials
 :::
 
 ::: {.g-col .collaborator-card}
-![](/images/Ug_2.jpg)
+![](/images/Ug_2.jpg){fig-alt="Chaxu Patel"}
 
 **Chaxu Patel**, IIT(ISM) Dhanbad
 
@@ -55,7 +57,7 @@ GenAI for Design
 :::
 
 ::: {.g-col .collaborator-card}
-![](/images/Ug_3.jpg)
+![](/images/Ug_3.jpg){fig-alt="Harikesh Pratap Verma"}
 
 **Harikesh Pratap Verma**, IIT(ISM) Dhanbad
 
@@ -77,7 +79,7 @@ Neural Control
 <!-- To add a new Candidates, copy one of these blocks -->
 
 ::: {.g-col .collaborator-card}
-![](/images/Phd_1.jpg)
+![](/images/Phd_1.jpg){fig-alt="Gajavada Sanjeevkumar"}
 
 **Gajavada Sanjeevkumar**, IIT(ISM) Dhanbad
 

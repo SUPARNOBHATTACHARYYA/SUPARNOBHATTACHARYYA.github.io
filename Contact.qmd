@@ -1,4 +1,6 @@
 ---
+pagetitle: "Contact"
+description-meta: "Contact details for Dr. Suparno Bhattacharyya, Department of Mechanical Engineering, IIT (ISM) Dhanbad, India."
 format: 
   html:
     theme:

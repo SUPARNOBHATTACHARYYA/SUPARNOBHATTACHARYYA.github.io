@@ -1,4 +1,6 @@
 ---
+pagetitle: "D2MMS 2026 Summer School"
+description-meta: "D2MMS 2026, a five-day international summer school held in hybrid mode at IIT (ISM) Dhanbad on July 1-5, 2026, hosted by the Department of Mechanical Engineering."
 format:
   html:
     css: styles.css
@@ -32,17 +34,17 @@ Thank you to all our speakers and attendees for contributing to a vibrant and su
 
 <!-- The layout-ncol=3 command automatically arranges these 6 images into 3 columns -->
 ::: {layout-ncol=3}
-![](/images/d2mms/Pic_1.jpeg)
+![](/images/d2mms/Pic_1.jpeg){fig-alt="Group of nine people in a seminar room at the D2MMS 2026 summer school"}
 
-![](/images/d2mms/Pic_2.JPG)
+![](/images/d2mms/Pic_2.JPG){fig-alt="Large group photo of D2MMS 2026 participants in front of the TEXMIN sign"}
 
-![](/images/d2mms/Pic_3.jpeg)
+![](/images/d2mms/Pic_3.jpeg){fig-alt="Three people in front of the TEXMIN, IIT (ISM) sign during D2MMS 2026"}
 
-![](/images/d2mms/Pic_4.jpg)
+![](/images/d2mms/Pic_4.jpg){fig-alt="D2MMS 2026 participants beside a screen showing a remote speaker"}
 
-![](/images/d2mms/Pic_5.JPG)
+![](/images/d2mms/Pic_5.JPG){fig-alt="D2MMS 2026 participants in a computer lab with a remote speaker on screen"}
 
-![](/images/d2mms/Pic_6.jpg)
+![](/images/d2mms/Pic_6.jpg){fig-alt="D2MMS 2026 participants on both sides of a screen showing a remote speaker"}
 :::
 
 <!-- This pushes the "view more..." link to the right side -->

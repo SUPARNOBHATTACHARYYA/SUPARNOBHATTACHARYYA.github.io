@@ -1,5 +1,5 @@
 -- Quarto lists directory pages as ".../index.html". Rewrite them to the canonical
--- ".../" form and drop pages whose canonical URL is another page.
+-- ".../" form. Drop pages whose canonical URL is another page and the Quarto sample posts.
 local path = (os.getenv("QUARTO_PROJECT_OUTPUT_DIR") or "docs") .. "/sitemap.xml"
 local file = assert(io.open(path, "rb"))
 local xml = file:read("a")
@@ -9,7 +9,7 @@ local seen = {}
 xml = xml:gsub("/index%.html</loc>", "/</loc>")
 xml = xml:gsub("%s*<url>.-</url>", function(entry)
   local loc = entry:match("<loc>(.-)</loc>")
-  if seen[loc] or loc:find("/publications/scikitrom.html", 1, true) then return "" end
+  if seen[loc] or loc:find("/publications/scikitrom.html", 1, true) or loc:find("/posts/", 1, true) then return "" end
   seen[loc] = true
 end)
 assert(next(seen), "sitemap.xml has no entries")

@@ -1,4 +1,5 @@
 ---
+description-meta: "A review of hyper-reduction techniques for the efficient simulation of large-scale engineering systems with projection-based reduced-order models."
 title: "Hyper-reduction Techniques for Efficient Simulation of Large-Scale Engineering Systems"
 format:
   html:
@@ -7,7 +8,7 @@ format:
     page-layout: article
 ---
 
-![](Hyperreduction_techniques.png)
+![](Hyperreduction_techniques.png){fig-alt="Hyper-reduction methods grouped as approximate-then-project (EIM, MPE, BPI, DEIM, GNAT, S-OPT) and project-then-approximate (ECSW, ECM, EQP)"}
 
 ------------------------------------------------------------------------
 

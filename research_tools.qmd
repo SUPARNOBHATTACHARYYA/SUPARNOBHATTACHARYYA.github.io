@@ -1,4 +1,6 @@
 ---
+pagetitle: "Research Tools and Software"
+description-meta: "Open research software from the D-cubed Lab: scikit-rom for reduced-order modeling, a curved beam element tool, Pub Assist, Texreader, PubQ Studio, and Zen."
 format: 
   html:
     theme:

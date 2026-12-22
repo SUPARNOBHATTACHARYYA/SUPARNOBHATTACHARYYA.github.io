@@ -1,4 +1,5 @@
 ---
+description-meta: "Reduced order modeling of a piecewise-linear flexible oscillator with nonsmooth boundary conditions that recovers its entire bifurcation structure."
 title: "Model reduction of a flexible nonsmooth oscillator recovers its entire bifurcation structure"
 format:
   html:
@@ -7,7 +8,7 @@ format:
     page-layout: article
 ---
 
-![](model_reduction.png)
+![](model_reduction.png){fig-alt="Projection-based model reduction with POD and energy closure, from the high-fidelity model to a reduced model that recovers the bifurcation structure"}
 
 
 

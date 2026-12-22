@@ -1,4 +1,6 @@
 ---
+pagetitle: "Curriculum Vitae"
+description-meta: "Curriculum vitae of Dr. Suparno Bhattacharyya, Assistant Professor in the Department of Mechanical Engineering at IIT (ISM) Dhanbad."
 format:
   html:
     css: styles.css

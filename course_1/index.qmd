@@ -1,4 +1,6 @@
 ---
+pagetitle: "Research Methodology (NMEC595)"
+description-meta: "Course page for Research Methodology and Statistics (NMEC595), a postgraduate course taught by Suparno Bhattacharyya at IIT (ISM) Dhanbad."
 title: "Research Methodology"
 sidebar: course-rm
 format: 
@@ -9,7 +11,7 @@ format:
     toc: false
 ---
 
-![](../images/course_3.png){style="width:100%; height:250px; object-fit:cover; border-radius:8px; margin-bottom:1rem;"}
+![](../images/course_3.png){fig-alt="Illustration of a magnifying glass over charts for the Research Methodology course" style="width:100%; height:250px; object-fit:cover; border-radius:8px; margin-bottom:1rem;"}
 
 ## Course Information
 

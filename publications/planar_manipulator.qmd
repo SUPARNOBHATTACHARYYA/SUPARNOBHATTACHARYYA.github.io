@@ -1,4 +1,5 @@
 ---
+description-meta: "Trajectory planning for a 3R planar manipulator with 8th order polynomials, and the effect of the number of knots on motion characteristics and jerk."
 title: "Analysis of the Effect of Number of Knots in a Trajectory on Motion Characteristics of a 3R Planar Manipulator"
 format:
   html:

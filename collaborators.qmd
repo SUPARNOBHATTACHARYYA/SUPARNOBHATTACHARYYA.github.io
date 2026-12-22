@@ -1,4 +1,6 @@
 ---
+pagetitle: "Collaborators"
+description-meta: "Research collaborators of Suparno Bhattacharyya at Penn State, IIT Kanpur, Texas A&M University, the University at Buffalo, and other institutions."
 format: 
   html:
     theme:
@@ -18,7 +20,7 @@ It has been an honor to collaborate with leading researchers and experts in the 
 <!-- To add a new collaborator, copy one of these blocks -->
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_2.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_2.jpg){fig-alt="Portrait of Joseph Cusumano"}
 
 [Joseph Cusumano](https://www.mri.psu.edu/mri/personnel-directory/jpc3)
 
@@ -26,7 +28,7 @@ Professor, Engineering Science and Mechanics Pennsylvania State University
 :::
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_1.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_1.jpg){fig-alt="Portrait of Anindya Chatterjee"}
 
 [Anindya Chatterjee](https://iitk.ac.in/new/anindya-chatterjee)
 
@@ -34,7 +36,7 @@ Professor, Department of Mechanical Engineering, IIT Kanpur
 :::
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_3.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_3.jpg){fig-alt="Portrait of Gary Dargush"}
 
 [Gary Dargush](https://engineering.buffalo.edu/mechanical-aerospace/people/faculty/g-dargush.html)
 
@@ -42,7 +44,7 @@ Professor, Department of Mechanical and Aerospace Engineering, University at Buf
 :::
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_9.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_9.jpg){fig-alt="Portrait of Jian Tao"}
 
 [Jian Tao](https://pvfa.tamu.edu/staff/jian-tao/)
 
@@ -52,7 +54,7 @@ Texas A&M University College of Engineering
 :::
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_7.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_7.jpg){fig-alt="Portrait of Jean Ragusa"}
 
 [Jean Ragusa](https://engineering.tamu.edu/nuclear/profiles/ragusa-jean-c.html)
 
@@ -64,7 +66,7 @@ Texas A&M University College of Engineering
 :::
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_8.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_8.jpg){fig-alt="Portrait of Eduardo Gildin"}
 
 [Eduardo Gildin](https://engineering.tamu.edu/petroleum/profiles/egildin.html)
 
@@ -75,7 +77,7 @@ Texas A&M University College of Engineering
 
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_5.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_5.jpg){fig-alt="Portrait of Satish Bukkapatnam"}
 
 [Satish Bukkapatnam](https://engineering.tamu.edu/industrial/profiles/bukkapatnam-satish.html)
 
@@ -85,7 +87,7 @@ Texas A&M University College of Engineering
 :::
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_4.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_4.jpg){fig-alt="Portrait of Youngsoo Choi"}
 
 [Youngsoo Choi](https://people.llnl.gov/choi15)
 
@@ -93,7 +95,7 @@ Research Scientist Staff Lawrence Livermore National Laboratory
 :::
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_6.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_6.jpg){fig-alt="Portrait of Tuhin Mukherjee"}
 
 [Tuhin Mukherjee](https://www.engineering.iastate.edu/people/profile/tuhinm/)
 
@@ -101,7 +103,7 @@ Assistant Professor, Department of Mechanical Engineering, Iowa State University
 :::
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_12.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_12.jpg){fig-alt="Portrait of G.L. Samuel"}
 
 [G.L. Samuel](https://home.iitm.ac.in/samuelgl/about.html)
 
@@ -110,7 +112,7 @@ Professor, Department of Mechanical Engineering, IIT Madras
 
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_13.webp){fig-alt="Alt text for Image 1"}
+![](/images/Co_13.webp){fig-alt="Portrait of Sabareesh Geetha Rajasekharan"}
 
 [Sabareesh Geetha Rajasekharan](https://www.bits-pilani.ac.in/hyderabad/prof-sabareesh-geetha-rajasekharan/)
 
@@ -119,7 +121,7 @@ Head & Professor, Department of Mechanical Engineering, BITS-Hyderabad Campus
 
 
 ::: {.g-col .collaborator-card}
-![](/images/Co_14.jpg){fig-alt="Alt text for Image 1"}
+![](/images/Co_14.jpg){fig-alt="Portrait of Arjun Roy"}
 
 [Arjun Roy](https://www.linkedin.com/in/arjun-roy-29ab8857/)
 

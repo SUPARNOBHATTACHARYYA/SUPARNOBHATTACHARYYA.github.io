@@ -1,4 +1,6 @@
 ---
+pagetitle: "Lab Software and Resources"
+description-meta: "Software used in the D-cubed Lab for coding, LaTeX writing, reference management, and collaboration, with download links."
 format:
   html:
     theme:

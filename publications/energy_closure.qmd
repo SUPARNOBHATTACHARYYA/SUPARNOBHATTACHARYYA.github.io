@@ -1,4 +1,5 @@
 ---
+description-meta: "An energy closure criterion for choosing the number of proper orthogonal modes in reduced order models of a kicked Euler-Bernoulli beam."
 title: "An Energy Closure Criterion for Model Reduction of a Kicked Euler-Bernoulli Beam"
 format:
   html:
@@ -7,7 +8,7 @@ format:
     page-layout: article
 ---
 
-![](energy_closure.png)
+![](energy_closure.png){fig-alt="Six plots of captured variance and energy closure error against the number of modes P"}
 
 ------------------------------------------------------------------------
 

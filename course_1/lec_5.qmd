@@ -1,4 +1,6 @@
 ---
+pagetitle: "Sampling Design"
+description-meta: "Lecture slides: Sampling Design. From Research Methodology and Statistics (NMEC595) by Suparno Bhattacharyya, IIT (ISM) Dhanbad."
 sidebar: course-rm
 format: 
   html:

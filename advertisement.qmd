@@ -1,6 +1,6 @@
 ---
-pagetitle: "Junior Research Fellow (JRF) Position"
-description-meta: "Junior Research Fellow position on the ANRF-ECRG project π-DUST, physics-informed data-driven modeling for structural twins, at IIT (ISM) Dhanbad."
+pagetitle: "JRF / Project Associate-I Position (π-DUST)"
+description-meta: "Junior Research Fellow / Project Associate-I position on the ANRF-ECRG project π-DUST at IIT (ISM) Dhanbad. Apply by January 12, 2027."
 format:
   html:
     css: styles.css
@@ -9,72 +9,104 @@ format:
 ---
 
 ::: {.page-header}
-# Advertisement
+# [Advertisement]{style="display: block; text-align: center;"}
 :::
 
 
-### Junior Research Fellow (JRF) in Data-Driven Modeling and Structural Twins
+### Junior Research Fellow (JRF) / Project Associate-I (PA-I) in Data-Driven Modeling and Structural Twins
 
-Applications are invited for one (1) Junior Research Fellow (JRF) position under the ANRF-ECRG sponsored project at the Department of Mechanical Engineering, IIT (ISM) Dhanbad. 
+Applications are invited for one (1) position of Junior Research Fellow (JRF) / Project Associate-I (PA-I) under the ANRF-ECRG sponsored project at the Department of Mechanical Engineering, IIT (ISM) Dhanbad.
+
+**Application Deadline:** January 12, 2027, at 11:59 PM IST
 
 **Project Title:** π-DUST: Physics-Informed Data-driven Modeling and Uncertainty Quantification with application to Structural Twins
 
 **Principal Investigator:** Prof. Suparno Bhattacharyya
 
-**Funding Agency:** ANRF-ECRG (Project No: PFMS/SRDP/1348/G)
+**Funding Agency:** ANRF-ECRG (Sanction No: ANRF/ECRG/2025/002185/ENS, dated June 15, 2026)
 
-**Project Tenure:** 3 years
+**IIT (ISM) Project No:** PFMS/SRDP/1348/G
 
-**Fellowship:** INR 37,000 (Basic) + 20% HRA
+**Advertisement Date:** December 9, 2026
+
+**Tenure:** Temporary appointment, initially for one year, extendable subject to performance, funds, and project tenure. The maximum is three years or until the end of the project, whichever is earlier.
+
+#### **Fellowship**
+
+| Position | Monthly fellowship |
+|:---------|:-------------------|
+| JRF | INR 37,000 + 20% HRA, if admissible |
+| PA-I, qualified in an ANRF-recognized examination | INR 37,000 + 20% HRA, if admissible |
+| PA-I, others | INR 30,000 + 20% HRA, if admissible |
+
+Upgradation to Senior Research Fellow (SRF): INR 42,000 per month + admissible HRA, subject to JRF assessment and applicable norms.
 
 #### **Job Description**
-The selected candidate will contribute to π-DUST, a research program developing data-driven technologies for engineering systems. The project combines computational mechanics, artificial intelligence, uncertainty quantification, and digital-twin technology. The candidate will work within an interdisciplinary team and engage with collaborators from institutions such as Texas A&M University and Penn State University. This role offers opportunities to contribute to research publications, open-source software, experimental validation, and industry-relevant solutions while building an international research network.
+The selected candidate will contribute to π-DUST, a research program combining computational mechanics, structural dynamics, reduced-order modeling, machine learning, and uncertainty quantification for the development of structural digital twins. The work includes developing and validating computational models, contributing to publications, open-source software, and experiments, and pursuing industry-relevant solutions. Opportunities to engage with collaborators at institutions such as Texas A&M University and Penn State University are subject to collaboration arrangements.
 
 #### **Essential Qualifications**
-**I.** A First-Class B.Tech/B.E. (GATE qualified) or a First-class M.E./M.Tech./M.Sc. in Mechanical Engineering, Applied Mathematics, Applied Mechanics, Civil Engineering, Aerospace Engineering, Computational Engineering, or a related discipline.
+**I.** A First-Class B.Tech./B.E. (GATE qualified) or M.E./M.Tech./M.Sc. in Mechanical Engineering, Applied Mathematics, Applied Mechanics, Civil Engineering, Aerospace Engineering, Computational Engineering, or a related discipline.
 
 **II.** Knowledge of solid mechanics, structural dynamics, or finite element methods.
 
+**III.** The JRF position requires GATE, CSIR-UGC NET, or an equivalent ANRF-recognized national-level selection examination. Others may be considered for PA-I (not guaranteed).
+
 #### **Desirable Qualifications**
-**I.** Prior research experience in the application of AI/ML in structural systems is highly desirable.
+**I.** Above 8.0 GPA or equivalent in Bachelor's and Master's degrees.
 
-**II.** Proficiency in Python and advanced computational/numerical tools (ANSYS Fluent, COMSOL Multiphysics, MATLAB, image-processing software).
+**II.** Above 80% in 10th and 12th.
 
-**III.** Background in control systems.
+**III.** Prior research experience in the application of AI/ML in structural systems is highly desirable.
 
-**IV.** Candidates holding a Master's degree in relevant research areas or possessing peer-reviewed journal publications will be given preference.
+**IV.** Proficiency in Python.
+
+**V.** Background in control systems.
+
+**VI.** Proficiency in advanced computational and numerical tools such as ANSYS Fluent, COMSOL Multiphysics, MATLAB, and image-processing software.
+
+**VII.** Candidates holding a Master's degree in the relevant research areas will be given preference. Additional preference will be given to applicants with peer-reviewed journal publications in the relevant areas.
 
 #### **Age Limit**
 
-The upper age limit is 32 years as of 1st January 2026 for UR candidates. Age relaxation for SC/ST/OBC and women candidates will be applicable as per GoI norms.
+The age limit is 30 years as on December 1, 2026. Relaxation for eligible categories will be as per applicable ANRF, GoI, and IIT (ISM) norms.
 
 ---
 
 ### How to Apply
-Interested and eligible candidates must apply by **August 27, 2026, at 11:55 PM**.
-
-Apply using the job link: [Click here](https://forms.gle/Yap2J8Uyzb8tJ4Fk8)
-
-
-OR
-
+Interested and eligible candidates must apply by **January 12, 2027, at 11:59 PM IST**, using either of the two options below.
 
 **1. Prepare your documents**
-Create a single folder containing the following documents in PDF format: Biodata/CV, self-attested mark sheets/certificates from graduation onward, proof of age, caste certificate (if applicable), and work-experience certificates (if applicable). Upload this folder to Google Drive and ensure the link is set to "view-accessible".
 
-**2. Email your application**
+Create a single Google Drive folder containing the following documents in PDF format, and give viewing access to suparno@iitism.ac.in:
 
-* **To:** suparno@iitism.ac.in
+* Biodata/CV
+* Self-attested mark sheets and certificates from Class X onward
+* GATE/NET or equivalent national-level examination certificate, if applicable
+* Proof of age
+* Caste certificate, if applicable
+* Work-experience certificates, if applicable
+* Publication details (DOIs or links), if applicable
 
-* **Subject:** Application for JRF (PI-DUST) - [Applicant's Full Name]
+**2. Write your statement (maximum 250 words)**
 
-* **Body:** The email body should serve as your cover letter (maximum 400 words). Explain in your own words why you wish to join the project and how your education, projects, technical skills, or research experience support your interest. 
+Describe a research or engineering problem you have worked on, your individual contribution, the methods you used, and the challenges you encountered. Explain why you wish to join π-DUST and how this experience prepares you to contribute to it.
 
-> **⚠️ IMPORTANT:** Do NOT attach any files directly to the email, as emails containing large attachments may be rejected by the IIT email system. AI-generated, generic, or templated emails are strictly discouraged. Long emails, incomplete applications, inaccessible Google Drive folders, or emails without the specified subject line may be discarded.
+**3. Submit your application**
+
+**Option 1: Google Form (preferred).** Complete the [application form](https://docs.google.com/forms/d/e/1FAIpQLSfnuS5yjZh9qUCVd6g6YtR4cJAfS2ar7XWoFh37qxPPEt06vA/viewform), including the folder link and your statement.
+
+**Option 2: Email.** Write to [suparno@iitism.ac.in](mailto:suparno@iitism.ac.in) with the subject **Application for JRF/PA-I (π-DUST) – [Applicant's Full Name]**. Put the folder link and your statement in the email body.
+
+> **⚠️ IMPORTANT:** Do NOT attach any files directly to the email, as emails containing large attachments may be rejected by the IIT email system. Write in your own words; generic, templated, or AI-generated statements are discouraged. Applications lacking project-specific motivation may not be shortlisted. Emails exceeding 250 words, incomplete applications, inaccessible Google Drive folders, emails with attachments, or emails without the specified subject line may be discarded.
+
+#### **Selection and Interview**
+
+Minimum qualification does not guarantee an interview. Shortlisting will be based on merit and project requirements. The interview mode will be communicated to shortlisted candidates. Candidates appearing for an in-person interview shall make their own arrangements for accommodation in Dhanbad, if required. No TA/DA will be provided for attending the interview.
 
 <br>
-<div style="text-align: center;">
-<a href="https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1749/Project%20JRF_2026-07-29_17-22-47.pdf" target="_blank" class="btn-custom">📄 Download Official Advertisement PDF</a>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfnuS5yjZh9qUCVd6g6YtR4cJAfS2ar7XWoFh37qxPPEt06vA/viewform" target="_blank" class="btn-custom">Apply via Google Form</a>
+<a href="https://www.linkedin.com/posts/suparnob_pi-dustrecruitment-ugcPost-7541151386332434432-cJjx/" target="_blank" class="btn-custom">📄 View Official Advertisement (LinkedIn)</a>
 </div>
 
 

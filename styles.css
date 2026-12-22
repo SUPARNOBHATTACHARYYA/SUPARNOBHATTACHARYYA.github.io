@@ -1443,3 +1443,30 @@ h1, h2, h3, h4, h5, h6, ul, ol {
   border: 2px solid #800000;
   line-height: 0;
 }
+
+/* scikit-rom paper page */
+.paper-meta {
+  font-size: 0.92rem;
+}
+.paper-links p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0 1.5rem;
+}
+.paper-summary {
+  padding: 1rem 1.25rem 0.1rem;
+  margin-bottom: 1.25rem;
+  border-left: 4px solid #800000;
+  background-color: rgba(128, 0, 0, 0.05);
+}
+.paper-page h2 {
+  margin-top: 2.25rem;
+}
+.paper-page table {
+  font-size: 0.92rem;
+}
+.paper-figure img {
+  width: 100%;
+  height: auto;
+}

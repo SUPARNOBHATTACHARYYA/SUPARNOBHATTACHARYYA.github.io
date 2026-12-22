@@ -2,6 +2,9 @@ project:
   type: website
   resources:
     - curved-beam/**
+    - robots.txt
+    - llms.txt
+  post-render: tools/clean-sitemap.lua
   output-dir: docs
 
 website:
@@ -49,6 +52,7 @@ website:
     collapse: true
     mainfont: "Adobe Garamond"
     logo: images/ISM_logo.png
+    logo-alt: "IIT (ISM) Dhanbad logo"
     logo-href: "https://suparnobhattacharyya.github.io/cv.html"  # Logo redirects CV
     title: "Suparno Bhattacharyya"
     title-href: index.qmd  # Text redirects to Home

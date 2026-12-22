@@ -1,0 +1,158 @@
+---
+title: "scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model"
+pagetitle: "scikit-rom: Python Platform for Projection-Based ROM | CAEE 2026"
+title-prefix: "scikit-rom: Python Platform for Projection-Based ROM | CAEE 2026" # same as pagetitle, so Quarto does not append the site name
+format:
+  html:
+    toc: false
+    page-layout: article
+    include-in-header: _head.html
+---
+
+<!-- The FAQ text and paper metadata below are mirrored in _head.html. Change both together. -->
+
+```{=html}
+<article>
+```
+
+::::: {.paper-page}
+
+[Suparno Bhattacharyya](../index.qmd)^1^, Ali Syed^2^, Jian Tao^3^, Jean C. Ragusa^4^
+
+::: {.paper-meta}
+^1^ Department of Mechanical Engineering, IIT (ISM) Dhanbad, India\
+^2^ Department of Mathematics, Texas A&M University, USA\
+^3^ Institute of Data Science, Texas A&M University, USA\
+^4^ Department of Nuclear Engineering, Texas A&M University, USA
+
+*Computer Applications in Engineering Education* (Wiley), Vol. 34, Issue 6, e70298. Published November 26, 2026. DOI: [10.1002/cae.70298](https://doi.org/10.1002/cae.70298)
+:::
+
+::: {.paper-links}
+[Published Paper (Wiley DOI)](https://doi.org/10.1002/cae.70298){.btn-custom}
+[GitHub Repository](https://github.com/suparnob100/scikit-rom){.btn-custom}
+[Documentation](https://scikitrom.github.io/){.btn-custom}
+[Citation (BibTeX)](#how-to-cite){.btn-custom}
+:::
+
+## At a Glance
+
+::: {.paper-summary}
+**scikit-rom** is an open-source Python library for projection-based reduced-order modeling (ROM) of finite-element simulations, built on scikit-fem. It was developed by Suparno Bhattacharyya (IIT (ISM) Dhanbad) with Ali Syed, Jian Tao, and Jean C. Ragusa (Texas A&M University) and published in *Computer Applications in Engineering Education* in 2026. scikit-rom makes each stage of the ROM workflow, from snapshot generation to hyper-reduction and error analysis, available as readable Python code, where most existing software hides these stages behind high-level abstractions or compiled solvers.
+:::
+
+| Key fact | Details |
+|:---|:-----|
+| Platform | Python 3.11 or later (v1.0.0-beta) |
+| Core dependency | scikit-fem |
+| Supported methods | POD, Galerkin projection, affine decomposition, DEIM/S-OPT, ECSW, ECM; GNAT from v2.0.0 |
+| Primary use cases | Graduate-level teaching and research prototyping in model reduction |
+| License and access | MIT license, source code on GitHub |
+| DOI | [10.1002/cae.70298](https://doi.org/10.1002/cae.70298) |
+| Repository | [github.com/suparnob100/scikit-rom](https://github.com/suparnob100/scikit-rom) |
+| Preprint | [arXiv:2608.04960](https://arxiv.org/abs/2608.04960) |
+
+: {tbl-colwidths="[28,72]"}
+
+## Abstract
+
+Projection-based reduced-order model (ROM) is widely adopted to accelerate computationally intensive, parameterized engineering simulations. However, most existing software obscures the multi-stage ROM workflow, encompassing snapshot generation, POD basis computation, Galerkin projection, offline–online decomposition, hyper-reduction, and error analysis, either behind high-level abstractions or within compiled solver infrastructures, making inspection and modification difficult. This paper introduces scikit-rom, an open-source Python package that fully implements the intrusive ROM workflow in a transparent, notebook-friendly format. Built atop the lightweight finite element library scikit-fem, scikit-rom offers modular problem templates, tools for snapshot generation, reduced-basis construction, assembly of elementwise reduced operators, online ROM solution, multiple hyper-reduction techniques (Discrete Empirical Interpolation Method, Energy-Conserving Sampling and Weighting, and Empirical Cubature Method), as well as integrated error reporting—all within a unified workflow. Four illustrative examples are provided—covering both linear and nonlinear, static and transient, heat transfer and solid mechanics problems—to demonstrate the workflow; Galerkin ROM results are benchmarked against libROM/pylibROM and a separate MFEM discretization. With every step exposed as readable Python code, the library is well suited both for research prototyping and for graduate-level teaching in model reduction. The project is developed openly, with source and examples at [github.com/suparnob100/scikit-rom](https://github.com/suparnob100/scikit-rom) and documentation at [scikitrom.github.io](https://scikitrom.github.io/).
+
+## Technical Overview
+
+Projection-based reduced-order modeling in Python with scikit-rom follows an offline-online split. In the offline stage, a full-order finite-element model is solved at selected parameter values, the solutions are compressed into a Proper Orthogonal Decomposition (POD) basis, and the governing operators are projected onto that basis. In the online stage, each new parameter value requires only the solution of the small reduced system.
+
+For nonlinear problems, the residual and Jacobian would still have to be assembled over the full mesh. Hyper-reduction removes this cost by evaluating them on a small sampled subset of the mesh. As an open-source ROM teaching platform, scikit-rom keeps each of these steps visible in the code.
+
+```{=html}
+<figure class="paper-figure">
+<img src="../images/scikit-rom-workflow.png" width="1200" height="630" alt="scikit-rom workflow for projection-based reduced-order modeling in Python: scikit-fem full-order model, snapshots, POD basis, Galerkin projection, and hyper-reduction offline, then reduced solve and error report online">
+<figcaption>The scikit-rom workflow. The offline stage trains the reduced-order model; the online stage solves it for new parameter values and reports the error.</figcaption>
+</figure>
+```
+
+## Methods and Capabilities
+
+The paper describes release v1.0.0-beta. The last column shows the release in which each capability is available.
+
+| Capability | What it does | Role in teaching and prototyping | Release |
+|:---|:-----|:-----|:--|
+| Finite element backend (scikit-fem) | Assembles full-order models from weak forms written in Python | Students read and edit the governing equations directly | v1.0.0-beta |
+| POD basis construction | Compresses solution snapshots with tolerance-based mode selection | Shows how singular value decay sets the size of the reduced model | v1.0.0-beta |
+| Affine decomposition | Separates parameter dependence from precomputed operators | Demonstrates the offline-online split and fast online assembly | v1.0.0-beta |
+| DEIM / S-OPT | Interpolates nonlinear terms from sampled degrees of freedom | Introduces interpolation-based hyper-reduction and sampling choices | v1.0.0-beta |
+| ECSW | Selects a subset of elements with positive weights | Demonstrates energy-conserving hyper-reduction for Galerkin ROMs | v1.0.0-beta |
+| ECM | Selects quadrature points with positive weights | Allows comparison of point-based and element-based sampling | v1.0.0-beta |
+| GNAT | Fits the residual by least squares from sampled degrees of freedom | Supports nonlinear and transient problems solved with Gauss-Newton | v2.0.0 |
+| scikit-rom Studio | Runs the workflow from a local browser app and writes scikit-rom code | Lets users explore each stage before editing the generated Python | v2.0.0 |
+
+: {tbl-colwidths="[22,31,33,14]"}
+
+## Reproducibility and Quick Start
+
+Install the release described in the paper:
+
+```bash
+pip install "git+https://github.com/suparnob100/scikit-rom@v1.0.0-beta"
+```
+
+The [scikit-rom GitHub repository](https://github.com/suparnob100/scikit-rom) contains the source code and example notebooks. The [v1 documentation](https://scikitrom.github.io/v1/) covers the paper release, and the [scikit-rom documentation site](https://scikitrom.github.io/) covers the current release.
+
+## Frequently Asked Questions
+
+### What is scikit-rom?
+
+scikit-rom is an open-source Python library for projection-based reduced-order modeling of finite-element simulations. Suparno Bhattacharyya, Ali Syed, Jian Tao, and Jean C. Ragusa introduced scikit-rom in a 2026 article in Computer Applications in Engineering Education. The library exposes snapshot generation, basis construction, projection, hyper-reduction, and error reporting as readable Python code for teaching and research prototyping.
+
+### How does scikit-rom integrate with scikit-fem for finite-element reduced-order modeling?
+
+scikit-rom uses scikit-fem as its finite-element backend. Problems are written as scikit-fem meshes, bases, and weak forms, and the full-order solutions computed with them become the training snapshots. scikit-rom then builds a Proper Orthogonal Decomposition basis from the snapshots and projects the linear and nonlinear scikit-fem forms onto that basis to obtain a small reduced system.
+
+### Which hyper-reduction methods are implemented in scikit-rom?
+
+scikit-rom implements the Discrete Empirical Interpolation Method (DEIM) with S-OPT sampling, Energy-Conserving Sampling and Weighting (ECSW), and the Empirical Cubature Method (ECM) in v1.0.0-beta, the release described in the 2026 paper. scikit-rom v2.0.0 adds the Gauss-Newton with Approximated Tensors (GNAT) method. Each method reduces the cost of assembling nonlinear terms by evaluating them on a small sampled subset.
+
+### How can I reproduce the results from the 2026 Computer Applications in Engineering Education paper?
+
+To reproduce the scikit-rom results from the 2026 Computer Applications in Engineering Education paper, install release v1.0.0-beta from the GitHub repository rather than the newer v2.0.0. The paper release requires Python 3.11 or later and includes example notebooks for heat transfer and computational mechanics. The Quick Start section of this page gives the exact pip command.
+
+### Who is scikit-rom designed for in engineering education and research?
+
+scikit-rom is designed for graduate students and instructors in model reduction courses and for researchers who prototype reduced-order modeling algorithms. Every step of the workflow is available as readable Python code in a notebook-friendly format, so students can inspect and modify each stage. Researchers can test new methods on linear and nonlinear, static and transient finite-element problems.
+
+## How to Cite {#how-to-cite}
+
+**APA**
+
+Bhattacharyya, S., Syed, A., Tao, J., & Ragusa, J. C. (2026). scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model. *Computer Applications in Engineering Education*, *34*(6), e70298. <https://doi.org/10.1002/cae.70298>
+
+**IEEE**
+
+S. Bhattacharyya, A. Syed, J. Tao, and J. C. Ragusa, "scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model," *Comput. Appl. Eng. Educ.*, vol. 34, no. 6, Art. no. e70298, Nov. 2026, doi: 10.1002/cae.70298.
+
+**BibTeX**
+
+```bibtex
+@article{Bhattacharyya2026scikitrom,
+  author    = {Bhattacharyya, Suparno and Syed, Ali and Tao, Jian and Ragusa, Jean C.},
+  title     = {scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model},
+  journal   = {Computer Applications in Engineering Education},
+  volume    = {34},
+  number    = {6},
+  pages     = {e70298},
+  year      = {2026},
+  month     = nov,
+  issn      = {1099-0542},
+  publisher = {Wiley},
+  doi       = {10.1002/cae.70298},
+  url       = {https://doi.org/10.1002/cae.70298}
+}
+```
+
+See also the [publications of Suparno Bhattacharyya](../publications.qmd) and the [research tools of the D-cubed Lab](../research_tools.qmd).
+
+:::::
+
+```{=html}
+</article>
+```

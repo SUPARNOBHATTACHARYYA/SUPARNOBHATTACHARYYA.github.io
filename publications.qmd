@@ -29,7 +29,7 @@ resources:
 ::::: pub-content
 **Suparno Bhattacharyya, Ali Syed, Jian Tao, Jean C. Ragusa** (2026J).\
 *Computer Applications in Engineering Education*\
-[scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model](publications/scikitrom.qmd)
+[scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model](scikit-rom/index.qmd)
 
 <a href="#" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#publication-modal" data-modal-title="Cite" data-modal-content="#cite-bhattacharyya_9">Cite</a> <a href="#" class="btn btn-outline btn-sm" data-bs-toggle="modal" data-bs-target="#publication-modal" data-modal-title="Abstract" data-modal-content="#abs-bhattacharyya_9">Abstract</a> <a href="https://doi.org/10.1002/cae.70298" class="btn btn-outline btn-sm" target="_blank">URL</a>
 

@@ -1,0 +1,24 @@
+# Suparno Bhattacharyya | D-cubed Lab, IIT (ISM) Dhanbad
+
+> Dr. Suparno Bhattacharyya is an Assistant Professor in the Department of Mechanical Engineering at IIT (ISM) Dhanbad, India. The D-cubed Lab develops efficient modeling techniques for the simulation and design of complex engineering systems, integrating computational mechanics, topology optimization, and data-driven modeling.
+
+## Featured publication: scikit-rom (2026)
+
+- [scikit-rom paper page](https://suparnobhattacharyya.github.io/scikit-rom/): Abstract, methods, quick start, FAQ, and citation for "scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model" by Suparno Bhattacharyya, Ali Syed, Jian Tao, and Jean C. Ragusa, Computer Applications in Engineering Education, 34(6), e70298, 2026.
+- [Published article (Wiley)](https://doi.org/10.1002/cae.70298): Version of record, DOI 10.1002/cae.70298.
+- [scikit-rom source code](https://github.com/suparnob100/scikit-rom): GitHub repository. Release v1.0.0-beta corresponds to the paper; v2.0.0 adds GNAT and scikit-rom Studio.
+- [scikit-rom documentation](https://scikitrom.github.io/): Documentation site.
+- [arXiv preprint](https://arxiv.org/abs/2608.04960): Preprint arXiv:2608.04960.
+
+## Research
+
+- [Publications](https://suparnobhattacharyya.github.io/publications.html): Journal articles, preprints, and conference papers.
+- [Research areas](https://suparnobhattacharyya.github.io/research.html): Research areas of the lab.
+- [Research tools](https://suparnobhattacharyya.github.io/research_tools.html): Software from the lab, including scikit-rom and a curved beam element tool.
+
+## People and teaching
+
+- [Home](https://suparnobhattacharyya.github.io/): Lab overview and biography of Suparno Bhattacharyya.
+- [Lab group](https://suparnobhattacharyya.github.io/labgroup.html): Members of the D-cubed Lab.
+- [Teaching](https://suparnobhattacharyya.github.io/teachings.html): Courses and course materials.
+- [Opportunities](https://suparnobhattacharyya.github.io/opportunities.html): Open positions.

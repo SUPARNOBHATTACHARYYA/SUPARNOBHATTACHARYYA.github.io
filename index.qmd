@@ -24,6 +24,7 @@ resources:
 ::: {.column-body style="margin-bottom: 20px;"}
 <p class="video-title">Scikitrom</p>
 <p class="video-desc">An open-source Python platform built on scikit-fem for transparent, notebook-friendly projection-based reduced-order modeling and hyper-reduction.</p>
+<p class="video-desc">New publication: <a href="scikit-rom/index.qmd">scikit-rom: Open-Source Python Platform for Projection-Based Reduced-Order Modeling (CAEE 2026)</a></p>
 <div class="video-frame"><video src="videos/studio_mwe.mp4" class="clickable-video" style="width: 100%; display: block;" autoplay muted loop playsinline onclick="openModal('videos/studio_mwe.mp4', 1)"></video></div>
 :::
 
@@ -138,7 +139,7 @@ function closeModal(event) {
     <p class="promo-desc">An open-source Python platform built on scikit-fem for transparent, notebook-friendly projection-based reduced-order modeling and hyper-reduction.</p>
     <video id="promoVideo" class="promo-video" src="videos/studio_mwe.mp4" autoplay muted loop playsinline controls preload="none"></video>
     <div class="promo-actions">
-      <a href="publications/scikitrom.html" class="btn-custom" autofocus>Read Paper &rarr;</a>
+      <a href="scikit-rom/index.qmd" class="btn-custom" autofocus>Read Paper &rarr;</a>
       <form method="dialog">
         <button type="submit" class="promo-dismiss">Close</button>
       </form>

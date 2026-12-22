@@ -5,6 +5,8 @@ format:
     css: styles.css
     toc: false
     page-layout: article
+    include-in-header:
+      text: '<link rel="canonical" href="https://suparnobhattacharyya.github.io/scikit-rom/">'
 resources:
   - ../videos/studio_mwe.mp4
 ---
@@ -13,6 +15,8 @@ resources:
 ![](../images/scikitrom.png){width="45%" fig-align="center" fig-alt="scikit-rom logo" style="margin-bottom: 1.5rem;"}
 
 <video src="../videos/studio_mwe.mp4" width="800px" height="500px" style="border: 1.5px solid #fff; margin-bottom: 30px;" autoplay muted loop playsinline></video>
+
+Paper page: [scikit-rom: Open-Source Python Platform for Projection-Based Reduced-Order Modeling (CAEE 2026)](../scikit-rom/index.qmd)
 
 ### Abstract
 

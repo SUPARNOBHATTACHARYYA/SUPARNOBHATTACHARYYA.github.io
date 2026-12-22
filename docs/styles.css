@@ -1476,3 +1476,29 @@ h2.center-heading {
   font-size: 2rem;
   border-bottom: none;
 }
+
+/* Keep wide content inside the phone screen */
+.logo-container-spread,
+.logo-container-spread p {
+  flex-wrap: wrap;
+}
+embed,
+main video,
+main iframe {
+  max-width: 100%;
+}
+@media (max-width: 640px) {
+  .logo-container-spread p {
+    justify-content: center;
+    gap: 1rem;
+  }
+  main table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+/* Darker links for contrast; :where() keeps buttons and menus unchanged */
+:where(.quarto-light) a {
+  color: #0b7a65;
+}

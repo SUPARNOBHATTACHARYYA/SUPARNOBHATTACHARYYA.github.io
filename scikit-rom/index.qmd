@@ -2,8 +2,11 @@
 title: "scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model"
 pagetitle: "scikit-rom: Python Platform for Projection-Based ROM | CAEE 2026"
 title-prefix: "scikit-rom: Python Platform for Projection-Based ROM | CAEE 2026" # same as pagetitle, so Quarto does not append the site name
+open-graph: false # set in _head.html
+twitter-card: false
 format:
   html:
+    canonical-url: false # this page sets its own canonical link
     toc: false
     page-layout: article
     include-in-header: _head.html

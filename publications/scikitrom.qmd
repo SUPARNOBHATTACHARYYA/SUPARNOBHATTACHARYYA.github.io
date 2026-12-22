@@ -3,6 +3,7 @@ description-meta: "Abstract and demo video for scikit-rom, an open-source Python
 title: "scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model"
 format:
   html:
+    canonical-url: false # this page sets its own canonical link
     css: styles.css
     toc: false
     page-layout: article

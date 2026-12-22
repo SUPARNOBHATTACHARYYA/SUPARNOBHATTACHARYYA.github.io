@@ -12,6 +12,8 @@ website:
   title: "Suparno Bhattacharyya"
   description: "Academic website of Suparno Bhattacharyya, Assistant Professor, IIT (ISM) Dhanbad"
   site-url: "https://suparnobhattacharyya.github.io/"
+  open-graph: true
+  twitter-card: true
   repo-url: "https://github.com/suparnobhattacharyya/suparnobhattacharyya.github.io"
   
   
@@ -165,6 +167,7 @@ website:
   
 format:
   html:
+    canonical-url: true
     theme:
       light: flatly
     css: styles.css

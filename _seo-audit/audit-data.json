@@ -1,0 +1,869 @@
+{
+ "meta": {
+  "domain": "suparnobhattacharyya.github.io",
+  "url": "https://suparnobhattacharyya.github.io/scikit-rom/",
+  "audit_date": "2026-12-22",
+  "pages_crawled": 51,
+  "html_pages": 51,
+  "sitemap_urls": 49,
+  "data_sources": [
+   "Custom HTTP crawl",
+   "PageSpeed Insights (web)",
+   "Browser at 375 px",
+   "Search Console (sitemap status)",
+   "WebSearch"
+  ],
+  "unavailable": [
+   "CrUX",
+   "GA4",
+   "DataForSEO",
+   "GSC API",
+   "claude-seo runtime"
+  ]
+ },
+ "summary": {
+  "health_score": 79,
+  "business_type": "Academic lab site with open-source software",
+  "top_findings": [
+   "Main pages are wider than a phone screen",
+   "Off-site records do not lead to the scikit-rom page",
+   "No page serves the hyper-reduction and scikit-fem tutorial searches"
+  ],
+  "quick_wins": [
+   "Add the mobile width CSS",
+   "Add DOI, journal reference and page link to arXiv",
+   "Add your website to GitHub, ORCID and YouTube",
+   "Darken the link color"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 76,
+   "weight": 22,
+   "what_works": [
+    "HTTPS with one redirect; correct 404 page",
+    "All 51 crawled URLs return 200 and all checked crawlers are allowed",
+    "The scikit-rom page was indexed on 2026-12-22"
+   ],
+   "findings": [
+    {
+     "title": "Pages are wider than a phone screen",
+     "severity": "High",
+     "description": "At a 375 px viewport: homepage 614 px (row of university logos), scikit-rom page 459 px (Methods and Capabilities table), 99-line FEM page 826 px (video), and lecture pages 826 px. All 16 lecture pages embed a PDF; 11 were measured too wide and the other 5 were not flagged in the sweep.",
+     "recommendation": "Add the CSS in fixes/01-mobile-width.css to styles.css.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "At 375 px, document width is 375 px. Tested on the live homepage, scikit-rom, lecture 3 and 99-line pages by injecting the CSS."
+    },
+    {
+     "title": "Search Console cannot read the sitemap",
+     "severity": "Medium",
+     "description": "Status is still \"Couldn't fetch\" with no last-read date on 2026-12-22. The live file returns 200 with 49 URLs, so no fault was found on the site.",
+     "recommendation": "Wait; if unchanged by 2026-12-29, resubmit it once.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Status changes to Success with 49 discovered pages."
+    },
+    {
+     "title": "No canonical link on 50 of 51 crawled URLs",
+     "severity": "Low",
+     "description": "Only the scikit-rom page declares one (publications/scikitrom.html, not in the crawl, also does). No duplicate-URL problem was observed, so this is preventive.",
+     "recommendation": "Set canonical-url: true for the site, and false on those two pages (fixes/02-quarto-settings.md).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each page has exactly one canonical. Without the exception, publications/scikitrom.html gets two conflicting ones (confirmed in a test build)."
+    },
+    {
+     "title": "Three stylesheet links return 404",
+     "severity": "Low",
+     "description": "course_1/styles.css, publications/styles.css and courses/collab.css return 404. The project stylesheet still loads from _quarto.yml.",
+     "recommendation": "Remove the per-page css lines, or point them to ../styles.css.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No 404 for .css in the browser network log."
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 72,
+   "weight": 23,
+   "what_works": [
+    "scikit-rom page: about 1,300 words, clear definition, five self-contained answers",
+    "Authors, affiliations, DOI and publication date are visible"
+   ],
+   "findings": [
+    {
+     "title": "No numerical result on the scikit-rom page",
+     "severity": "Medium",
+     "description": "The page gives no error, speedup or problem size.",
+     "recommendation": "Add one or two figures from the published paper. TO CONFIRM by the author.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "The figures match the paper."
+    },
+    {
+     "title": "No worked scikit-fem example",
+     "severity": "Medium",
+     "description": "A search for building a reduced-order model with scikit-fem returned another site's tutorial and not scikit-rom.",
+     "recommendation": "Add a short worked example, or a page linking to the first-ROM guide in the documentation.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "The same search names scikit-rom."
+    },
+    {
+     "title": "Very thin pages in the sitemap",
+     "severity": "Medium",
+     "description": "16 lecture pages have 9-16 words outside the PDF. cv.html has 7, research_exp.html 5, courses/course_2.html 8 and courses/course_1.html 14.",
+     "recommendation": "Add a 50-100 word summary to each lecture; finish or remove the empty pages.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each page kept in the sitemap has its own text."
+    },
+    {
+     "title": "Two broken outbound links",
+     "severity": "Low",
+     "description": "media.qmd line 23 (2024 SPAICD recipients) and teachings.qmd line 102 (pylibROM materials) open 404 pages at Texas A&M; confirmed in a browser.",
+     "recommendation": "Replace or remove the links. New addresses are not known.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Both links open a real page."
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 82,
+   "weight": 20,
+   "what_works": [
+    "One H1 on every page",
+    "49 of 51 crawled URLs have a description; no duplicate titles between different pages",
+    "scikit-rom title is 64 characters and its description 152"
+   ],
+   "findings": [
+    {
+     "title": "Eight pages have no internal links",
+     "severity": "Medium",
+     "description": "research_exp, digital-twin, Contact, data-driven-modeling, lattice-metamaterials, courses/course_1, courses/course_2 and course_1/intro were reached only through the sitemap.",
+     "recommendation": "Link the useful ones from research.html or teachings.html; remove the rest.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "A crawl from the homepage reaches them."
+    },
+    {
+     "title": "Link color is too faint",
+     "severity": "Medium",
+     "description": "Green links (#18BC9C) on the light background have a contrast of 2.29:1; the accessibility minimum is 4.5:1. Lighthouse flags this on the scikit-rom page.",
+     "recommendation": "Use a darker green, #0B7A65 (fixes/01-mobile-width.css, optional second part).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse accessibility rises above 95."
+    },
+    {
+     "title": "Link previews missing on every page except scikit-rom",
+     "severity": "Low",
+     "description": "50 crawled URLs have no social title or image. This affects shared links, not ranking.",
+     "recommendation": "Set open-graph and twitter-card to true (fixes/02-quarto-settings.md).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "og:title appears in the page source."
+    },
+    {
+     "title": "Long publication titles",
+     "severity": "Info",
+     "description": "Nine publication titles run 95-134 characters with the site name. They are real paper titles.",
+     "recommendation": "No change needed.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "None."
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 84,
+   "weight": 10,
+   "what_works": [
+    "ScholarlyArticle, SoftwareSourceCode, FAQPage and BreadcrumbList parse without errors",
+    "Rich Results Test on 2026-12-22: article and breadcrumb items valid"
+   ],
+   "findings": [
+    {
+     "title": "The person and lab have no structured data",
+     "severity": "Medium",
+     "description": "The homepage has no Person or Organization data, so the author entity is defined only on the scikit-rom page.",
+     "recommendation": "Add fixes/03-person-schema.jsonld to the homepage.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "validator.schema.org reports one Person with no errors."
+    },
+    {
+     "title": "FAQPage gives no Google rich result",
+     "severity": "Info",
+     "description": "Google retired FAQ rich results in May 2026.",
+     "recommendation": "Keep it; do not extend it for ranking purposes.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "None."
+    }
+   ]
+  },
+  {
+   "name": "Performance (CWV)",
+   "score": 88,
+   "weight": 10,
+   "what_works": [
+    "scikit-rom: 94 on mobile and 92 on desktop; mobile LCP 2.4 s, CLS 0.034, TBT 10 ms",
+    "Homepage: 84 on mobile, up from 56 before the video fix"
+   ],
+   "findings": [
+    {
+     "title": "Homepage main content loads slowly on mobile",
+     "severity": "Medium",
+     "description": "LCP is 4.1 s against a 2.5 s target. The page transfers 17,957 KiB, mostly the popup video.",
+     "recommendation": "Compress videos/studio_mwe.mp4 (16.0 MB) and the large images.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "PageSpeed mobile LCP below 2.5 s; page below 6 MB."
+    },
+    {
+     "title": "Render-blocking files",
+     "severity": "Low",
+     "description": "Estimated saving of about 1.4 s on the scikit-rom page. These come from the Quarto theme.",
+     "recommendation": "Leave as is; the page already scores 94.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "None."
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 81,
+   "weight": 10,
+   "what_works": [
+    "Lighthouse Agentic Browsing 3/3 on both tested pages",
+    "All text is in the raw HTML"
+   ],
+   "findings": [
+    {
+     "title": "Off-site records do not lead to this page",
+     "severity": "High",
+     "description": "The arXiv record has no DOI, journal reference or link to the page. Both GitHub profiles, ORCID and the YouTube channel have no website link.",
+     "recommendation": "Use the text in fixes/04-offsite.md.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "arXiv shows the DOI; each profile links to the site."
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 72,
+   "weight": 5,
+   "what_works": [
+    "No image lacks alt text across 260 image uses"
+   ],
+   "findings": [
+    {
+     "title": "Oversized photos",
+     "severity": "Medium",
+     "description": "Five event photos in images/d2mms are 1.4-5.0 MB each (Pic_6 is 5.0 MB); banner.png is 848 KB.",
+     "recommendation": "Resize to 1600 px wide and compress.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each file is below 400 KB."
+    },
+    {
+     "title": "Images have no width and height",
+     "severity": "Low",
+     "description": "258 of 260 image uses lack dimensions. Measured layout shift is still good (0.006-0.068).",
+     "recommendation": "Set dimensions on large images when editing pages.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "CLS stays below 0.1."
+    }
+   ]
+  }
+ ],
+ "keyword_opportunities": {
+  "data_source": "WebSearch",
+  "note": "Search volume was not measured. \"Not checked\" rows are inferred topics.",
+  "items": [
+   {
+    "keyword": "scikit-rom",
+    "cluster": "Brand",
+    "intent": "Navigational",
+    "est_difficulty": "Low",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Site not in results (WebSearch)",
+    "serp_features": [],
+    "recommended_action": "Fix off-site links; consider PyPI",
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "scikit-rom Python reduced-order modeling scikit-fem Bhattacharyya",
+    "cluster": "Brand",
+    "intent": "Navigational",
+    "est_difficulty": "Low",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "arXiv preprint shown; page not shown (WebSearch)",
+    "serp_features": [],
+    "recommended_action": "Add DOI and page link to arXiv",
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "Suparno Bhattacharyya IIT ISM Dhanbad",
+    "cluster": "Person",
+    "intent": "Navigational",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Site shown, 4 URLs (WebSearch)",
+    "serp_features": [],
+    "recommended_action": "Add Person data to homepage",
+    "target_url": "https://suparnobhattacharyya.github.io/"
+   },
+   {
+    "keyword": "open-source Python library for projection-based reduced-order modeling",
+    "cluster": "Software",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "arXiv preprint shown; page not shown (WebSearch)",
+    "serp_features": [],
+    "recommended_action": "Optimize existing page",
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "best hyper-reduction software DEIM ECSW ECM Python",
+    "cluster": "Hyper-reduction",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Site PDF shown; page not shown (WebSearch)",
+    "serp_features": [],
+    "recommended_action": "Link the PDF topic to the page",
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "hyper-reduction tutorial python finite element",
+    "cluster": "Hyper-reduction",
+    "intent": "Informational",
+    "est_difficulty": "Low",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Site PDF observed first (WebSearch)",
+    "serp_features": [],
+    "recommended_action": "Create an HTML page for the tutorial PDF",
+    "target_url": "https://suparnobhattacharyya.github.io/publications.html"
+   },
+   {
+    "keyword": "build a reduced-order model with scikit-fem POD Galerkin",
+    "cluster": "Tutorial",
+    "intent": "Informational",
+    "est_difficulty": "Low",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Site not in results (WebSearch)",
+    "serp_features": [],
+    "recommended_action": "Add worked example",
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "teaching reduced-order modeling Python notebooks finite element",
+    "cluster": "Teaching",
+    "intent": "Informational",
+    "est_difficulty": "Low",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "arXiv preprint shown; page not shown (WebSearch)",
+    "serp_features": [],
+    "recommended_action": "Add course-use section",
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "pyMOR alternatives RBniCS pylibROM comparison",
+    "cluster": "Comparison",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "arXiv preprint shown; page not shown (WebSearch)",
+    "serp_features": [],
+    "recommended_action": "Add a factual comparison table",
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "scikit-fem reduced-order model",
+    "cluster": "Tutorial",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not checked",
+    "serp_features": [],
+    "recommended_action": "Add worked example",
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "ECSW hyper-reduction Python",
+    "cluster": "Hyper-reduction",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not checked",
+    "serp_features": [],
+    "recommended_action": "Link to documentation concept page",
+    "target_url": "https://suparnob100.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "empirical cubature method Python",
+    "cluster": "Hyper-reduction",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not checked",
+    "serp_features": [],
+    "recommended_action": "Link to documentation concept page",
+    "target_url": "https://suparnob100.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "DEIM Python implementation",
+    "cluster": "Hyper-reduction",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not checked",
+    "serp_features": [],
+    "recommended_action": "Link to documentation concept page",
+    "target_url": "https://suparnob100.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "GNAT reduced-order model Python",
+    "cluster": "Hyper-reduction",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not checked",
+    "serp_features": [],
+    "recommended_action": "Link to documentation concept page",
+    "target_url": "https://suparnob100.github.io/scikit-rom/"
+   },
+   {
+    "keyword": "POD Galerkin Python tutorial",
+    "cluster": "Tutorial",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not checked",
+    "serp_features": [],
+    "recommended_action": "Add worked example",
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+  "items": [
+   {
+    "question": "What is scikit-rom?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "TOFU",
+    "answered_on_site": true,
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/",
+    "serp_format": "Direct answer block"
+   },
+   {
+    "question": "Which hyper-reduction methods does scikit-rom support?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "TOFU",
+    "answered_on_site": true,
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/",
+    "serp_format": "Direct answer block"
+   },
+   {
+    "question": "How do I install scikit-rom?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "TOFU",
+    "answered_on_site": true,
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/",
+    "serp_format": "Direct answer block"
+   },
+   {
+    "question": "How is scikit-rom different from pyMOR and RBniCS?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "TOFU",
+    "answered_on_site": false,
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/",
+    "serp_format": "Comparison table"
+   },
+   {
+    "question": "How do I build a POD-Galerkin model with scikit-fem?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "TOFU",
+    "answered_on_site": false,
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/",
+    "serp_format": "How-to steps"
+   },
+   {
+    "question": "How much faster is the reduced-order model?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "TOFU",
+    "answered_on_site": false,
+    "target_url": "https://suparnobhattacharyya.github.io/scikit-rom/",
+    "serp_format": "Direct answer block"
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "Named most often as alternatives in the reduced-order modeling searches",
+  "competitors": [
+   "pyMOR",
+   "RBniCS"
+  ],
+  "dimensions": [
+   {
+    "dimension": "PyPI package",
+    "your_site": "Not on PyPI",
+    "competitors": "pyMOR: yes; RBniCS: not checked",
+    "winner": "pyMOR"
+   },
+   {
+    "dimension": "Named when searching for alternatives",
+    "your_site": "Yes, through arXiv",
+    "competitors": "Yes",
+    "winner": "Competitors"
+   },
+   {
+    "dimension": "Teaching searches",
+    "your_site": "First result, through arXiv",
+    "competitors": "RBniCS named with a course",
+    "winner": "scikit-rom"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Worked scikit-fem example",
+   "gap_type": "Missing page",
+   "funnel_stage": "MOFU",
+   "why_it_matters": "Another tutorial answers this search",
+   "recommended_format": "Guide",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "HTML page for the hyper-reduction tutorial PDF",
+   "gap_type": "Missing page",
+   "funnel_stage": "MOFU",
+   "why_it_matters": "The PDF is already found first, but it does not lead readers to scikit-rom",
+   "recommended_format": "Guide",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Numerical results",
+   "gap_type": "Missing proof",
+   "funnel_stage": "MOFU",
+   "why_it_matters": "No quotable result on the page",
+   "recommended_format": "Short passage",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Comparison with pyMOR and RBniCS",
+   "gap_type": "Missing comparison",
+   "funnel_stage": "MOFU",
+   "why_it_matters": "People search for alternatives",
+   "recommended_format": "Comparison table",
+   "priority": "Medium",
+   "effort": "Medium"
+  }
+ ],
+ "ai_readiness": {
+  "summary": "Accessible and quotable; weak off-site links.",
+  "score": 81,
+  "citability_score": 76,
+  "agentic_fraction": "3/3",
+  "llms_txt": "Present",
+  "crawlers": {
+   "Googlebot": "Allowed",
+   "Bingbot": "Allowed",
+   "OAI-SearchBot": "Allowed",
+   "Claude-SearchBot": "Allowed",
+   "PerplexityBot": "Allowed",
+   "Applebot": "Allowed",
+   "GPTBot": "Allowed",
+   "ClaudeBot": "Allowed",
+   "Google-Extended": "Allowed",
+   "CCBot": "Allowed",
+   "Applebot-Extended": "Allowed"
+  }
+ },
+ "assistant_visibility": {
+  "tested_date": "2026-12-22",
+  "recheck_date": "2027-01-21",
+  "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer": "Point-in-time directional snapshot; LLM answers vary by model, session, and location.",
+  "queries": [
+   {
+    "query": "scikit-rom",
+    "query_type": "Brand",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "github.com/Willcox-Research-Group",
+     "rom.readthedocs.io",
+     "pressio.github.io"
+    ],
+    "factual_errors": "I found no project named exactly 'scikit-rom.'"
+   },
+   {
+    "query": "who is Suparno Bhattacharyya IIT ISM Dhanbad reduced-order modeling",
+    "query_type": "Brand",
+    "appeared": true,
+    "domain_cited": true,
+    "sources_cited": [
+     "iitism.ac.in",
+     "suparnobhattacharyya.github.io"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "open-source Python library for projection-based reduced-order modeling",
+    "query_type": "Category",
+    "appeared": true,
+    "domain_cited": false,
+    "sources_cited": [
+     "arxiv.org/pdf/2608.04960"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "best hyper-reduction software DEIM ECSW ECM Python finite element",
+    "query_type": "Category",
+    "appeared": true,
+    "domain_cited": true,
+    "sources_cited": [
+     "arxiv.org/pdf/2608.04960",
+     "suparnobhattacharyya.github.io/publications/Hyperreduction_tutorial.pdf"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "how to build a reduced-order model with scikit-fem POD Galerkin",
+    "query_type": "Use-Case",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "reducedbasis.github.io"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "teaching reduced-order modeling to graduate students open-source Python notebooks finite element",
+    "query_type": "Use-Case",
+    "appeared": true,
+    "domain_cited": false,
+    "sources_cited": [
+     "arxiv.org/pdf/2608.04960"
+    ],
+    "factual_errors": "Described only as a preprint; the paper is published"
+   }
+  ]
+ },
+ "offsite_entity": {
+  "canonical_name": "scikit-rom",
+  "alternate_names": [
+   "SCIKIT-ROM",
+   "skrom"
+  ],
+  "profiles": [
+   {
+    "platform": "GitHub",
+    "url": "https://github.com/suparnob100/scikit-rom",
+    "links_to_site": true,
+    "name_match": "Exact",
+    "facts_status": "Aligned",
+    "notes": "README links to the page"
+   },
+   {
+    "platform": "Directory",
+    "url": "https://arxiv.org/abs/2608.04960",
+    "links_to_site": false,
+    "name_match": "Exact",
+    "facts_status": "Contradicts site",
+    "notes": "No DOI; title ends in Modeling, published title in Model"
+   },
+   {
+    "platform": "Directory",
+    "url": "https://orcid.org/0000-0002-9077-3415",
+    "links_to_site": false,
+    "name_match": "Exact",
+    "facts_status": "Contradicts site",
+    "notes": "Texas A&M role: Postdoctoral Scholar vs Assistant Research Scientist"
+   },
+   {
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/@scikit-rom",
+    "links_to_site": false,
+    "name_match": "Exact",
+    "facts_status": "Stale",
+    "notes": "Default description"
+   }
+  ],
+  "fact_contradictions": [
+   "ORCID: Postdoctoral Scholar at Texas A&M; homepage: Assistant Research Scientist"
+  ]
+ },
+ "fix_kit": {
+  "fixes_dir": "fixes/",
+  "unconfirmed_facts": [
+   "TO CONFIRM: Texas A&M role (Postdoctoral Scholar or Assistant Research Scientist)",
+   "TO CONFIRM: error and speedup figures from the paper",
+   "TO CONFIRM: new addresses for the two broken Texas A&M links"
+  ],
+  "files": [
+   {
+    "filename": "01-mobile-width.css",
+    "type": "css",
+    "title": "Mobile width fix",
+    "target": "styles.css",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": true
+   },
+   {
+    "filename": "02-quarto-settings.md",
+    "type": "md",
+    "title": "Canonical links and previews",
+    "target": "_quarto.yml and two pages",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": true
+   },
+   {
+    "filename": "03-person-schema.jsonld",
+    "type": "jsonld",
+    "title": "Person data",
+    "target": "Homepage head",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": true
+   },
+   {
+    "filename": "04-offsite.md",
+    "type": "md",
+    "title": "Profile and arXiv text",
+    "target": "Off-site accounts",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "README.md",
+    "type": "md",
+    "title": "How to apply the fixes",
+    "target": "-",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": true
+   }
+  ]
+ },
+ "limitations": [
+  "The audit skill's own tools were not installed, so the crawl, on-page checks and scoring used equivalent custom checks.",
+  "The official data-file validator was not run, for the same reason.",
+  "No real-user speed data exists for this site yet.",
+  "Backlinks, traffic, search volume and live AI assistants were not measured.",
+  "All work was done in one pass, without separate specialist agents."
+ ],
+ "recheck": {
+  "target_date": "2027-01-21",
+  "checks": [
+   "Re-run the six queries",
+   "PageSpeed on both pages",
+   "Sitemap status",
+   "Phone width at 375 px"
+  ]
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Quick Wins",
+    "timeframe": "Days 1-7",
+    "items": [
+     "Add the mobile width CSS",
+     "Add DOI, journal reference and page link to arXiv",
+     "Add your website to GitHub, ORCID and YouTube",
+     "Darken the link color",
+     "Fix the two broken links",
+     "Turn on canonical links and previews, with the two exceptions",
+     "Add Person data to the homepage"
+    ]
+   },
+   {
+    "name": "Phase 2: Strategic Investments",
+    "timeframe": "Weeks 2-8",
+    "items": [
+     "Create an HTML page for the hyper-reduction tutorial, linking to scikit-rom",
+     "Add a worked scikit-fem example",
+     "Add numerical results and a comparison table",
+     "Compress the 16 MB video and large photos",
+     "Summarize lecture pages; link or remove the eight unlinked pages",
+     "Publish scikit-rom on PyPI"
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "fixes_dir": "fixes/"
+ }
+}

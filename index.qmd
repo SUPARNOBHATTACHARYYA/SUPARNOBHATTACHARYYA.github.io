@@ -7,6 +7,27 @@ format:
     css: styles.css
     toc: false
     page-layout: article
+    include-in-header:
+      text: |
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "@id": "https://suparnobhattacharyya.github.io/#person",
+          "name": "Suparno Bhattacharyya",
+          "url": "https://suparnobhattacharyya.github.io/",
+          "jobTitle": "Assistant Professor",
+          "worksFor": {
+            "@type": "CollegeOrUniversity",
+            "name": "Indian Institute of Technology (Indian School of Mines) Dhanbad"
+          },
+          "sameAs": [
+            "https://orcid.org/0000-0002-9077-3415",
+            "https://www.linkedin.com/in/suparnob/",
+            "https://github.com/SUPARNOBHATTACHARYYA"
+          ]
+        }
+        </script>
 resources:
   - videos/studio_mwe.mp4
   - videos/99-line.mp4

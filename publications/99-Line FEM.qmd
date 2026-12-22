@@ -3,6 +3,7 @@ description-meta: "A 99-line Python finite element code built on scikit-fem for 
 title: "A 99-Line FEM Code for Simulating a Moving Point Heat Source Over a Domain"
 format:
   html:
+    canonical-url: "https://suparnobhattacharyya.github.io/publications/99-Line%20FEM.html"
     css: styles.css
     toc: false
     page-layout: article

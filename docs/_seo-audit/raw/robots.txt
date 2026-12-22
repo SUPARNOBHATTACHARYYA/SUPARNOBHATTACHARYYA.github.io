@@ -1,0 +1,15 @@
+# Search crawlers and AI search/retrieval crawlers may access the whole site.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://suparnobhattacharyya.github.io/sitemap.xml

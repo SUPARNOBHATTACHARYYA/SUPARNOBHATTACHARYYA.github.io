@@ -30,7 +30,7 @@ format:
 
 ```{=html}
 <iframe
-  src="../docs/course_1/intro.html"
+  src="intro.html"
   title="Research Methodology slides"
   width="100%"
   height="500"

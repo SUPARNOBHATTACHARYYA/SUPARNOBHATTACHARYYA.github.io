@@ -25,7 +25,7 @@ format:
 ^3^ Institute of Data Science, Texas A&M University, USA\
 ^4^ Department of Nuclear Engineering, Texas A&M University, USA
 
-*Computer Applications in Engineering Education* (Wiley), Vol. 34, Issue 6, e70298. Published November 26, 2026. DOI: [10.1002/cae.70298](https://doi.org/10.1002/cae.70298)
+*Computer Applications in Engineering Education* (Wiley), Vol. 34, Issue 6, e70298. Published November 26, 2026. DOI: [doi.org/10.1002/cae.70298](https://doi.org/10.1002/cae.70298)
 :::
 
 ::: {.paper-links}
@@ -48,7 +48,7 @@ format:
 | Supported methods | POD, Galerkin projection, affine decomposition, DEIM/S-OPT, ECSW, ECM; GNAT from v2.0.0 |
 | Primary use cases | Graduate-level teaching and research prototyping in model reduction |
 | License and access | MIT license, source code on GitHub |
-| DOI | [10.1002/cae.70298](https://doi.org/10.1002/cae.70298) |
+| DOI | [doi.org/10.1002/cae.70298](https://doi.org/10.1002/cae.70298) |
 | Repository | [github.com/suparnob100/scikit-rom](https://github.com/suparnob100/scikit-rom) |
 | Preprint | [arXiv:2608.04960](https://arxiv.org/abs/2608.04960) |
 

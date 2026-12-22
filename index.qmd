@@ -12,6 +12,8 @@ resources:
   - videos/99-line.mp4
   - videos/metamat_demo_4min.mp4
   - images/scikitrom.png
+  - images/scikitrom-poster.jpg
+  - images/metamat-poster.jpg
 ---
 
 <!-- HIRING ALERT BUTTON (Forced Center) -->
@@ -21,14 +23,14 @@ resources:
 
 # About D-cubed Lab {.center-heading}
 
-![](images/home/D3_logo.png){fig-alt="D-cubed Lab logo: data-driven modeling, digital twin, design" width=30% height=50% fig-align="center"}
+![](images/home/D3_logo.png){fig-alt="D-cubed Lab logo: data-driven modeling, digital twin, design" width=30% height=50% style="aspect-ratio: 1;" fig-align="center"}
 
 <!-- SCIKIT-ROM DEMO VIDEO (same width as the two videos below) -->
 ::: {.column-body style="margin-bottom: 20px;"}
 <p class="video-title">Scikitrom</p>
 <p class="video-desc">An open-source Python platform built on scikit-fem for transparent, notebook-friendly projection-based reduced-order modeling and hyper-reduction.</p>
 <p class="video-desc">New publication: <a href="scikit-rom/index.qmd">scikit-rom: Open-Source Python Platform for Projection-Based Reduced-Order Modeling (CAEE 2026)</a></p>
-<div class="video-frame"><video src="videos/studio_mwe.mp4" class="clickable-video" style="width: 100%; display: block;" autoplay muted loop playsinline onclick="openModal('videos/studio_mwe.mp4', 1)"></video></div>
+<div class="video-frame"><video src="videos/studio_mwe.mp4" poster="images/scikitrom-poster.jpg" preload="none" class="clickable-video" style="width: 100%; display: block; aspect-ratio: 16 / 9;" muted loop playsinline onclick="openModal('videos/studio_mwe.mp4', 1)"></video></div>
 :::
 
 <!-- METAMAT TITLE AND DESCRIPTION -->
@@ -41,7 +43,7 @@ resources:
 ::: {.column-body style="display: flex; justify-content: space-between; margin-bottom: 40px;"}
 
 <!-- Video 2 (Speed: 4x) -->
-<div class="video-frame"><video src="videos/metamat_demo_4min.mp4" class="clickable-video" style="width: 100%; display: block;" autoplay muted loop playsinline onloadedmetadata="this.playbackRate = 4;" onclick="openModal('videos/metamat_demo_4min.mp4', 4)"></video></div>
+<div class="video-frame"><video src="videos/metamat_demo_4min.mp4" poster="images/metamat-poster.jpg" preload="none" class="clickable-video" style="width: 100%; display: block; aspect-ratio: 16 / 9;" muted loop playsinline onloadedmetadata="this.playbackRate = 4;" onclick="openModal('videos/metamat_demo_4min.mp4', 4)"></video></div>
 
 :::
 
@@ -49,7 +51,7 @@ At the D-cubed Lab, we investigate and develop efficient modeling techniques for
 
 A core theme of our work is the development of **intrusive and nonintrusive data-driven methods** that retain physical accuracy while enabling significant computational speed-ups. These tools are critical for simulating nonlinear, multiphysics phenomena efficiently—whether in structural dynamics, materials design, or energy systems.
 
-![](images/home_banner.jpg){fig-alt="Overview of D-cubed Lab research: lattice metamaterials, experimental solid mechanics, and data-driven modeling of dynamical and parametric systems" width="100%" style="margin: 40px auto;"}
+![](images/home_banner.jpg){fig-alt="Overview of D-cubed Lab research: lattice metamaterials, experimental solid mechanics, and data-driven modeling of dynamical and parametric systems" width="100%" style="margin: 40px auto; aspect-ratio: 1912 / 1071;"}
 
 Our contributions span:
 
@@ -137,10 +139,10 @@ function closeModal(event) {
         <button type="submit" class="promo-close" aria-label="Close popup">&times;</button>
       </form>
     </div>
-    <img src="images/scikitrom.png" alt="scikit-rom logo" class="promo-logo">
+    <img src="images/scikitrom.png" alt="scikit-rom logo" class="promo-logo" width="576" height="192">
     <p id="scikitrom-promo-title" class="promo-title">scikit-rom: Open-Source Python Platform for Reduced-Order Modeling</p>
     <p class="promo-desc">An open-source Python platform built on scikit-fem for transparent, notebook-friendly projection-based reduced-order modeling and hyper-reduction.</p>
-    <video id="promoVideo" class="promo-video" src="videos/studio_mwe.mp4" autoplay muted loop playsinline controls preload="none"></video>
+    <video id="promoVideo" class="promo-video" src="videos/studio_mwe.mp4" poster="images/scikitrom-poster.jpg" muted loop playsinline controls preload="none"></video>
     <div class="promo-actions">
       <a href="scikit-rom/index.qmd" class="btn-custom" autofocus>Read Paper &rarr;</a>
       <form method="dialog">
@@ -154,7 +156,15 @@ function closeModal(event) {
 document.addEventListener('DOMContentLoaded', () => {
   const dialog = document.getElementById('scikitrom-promo-dialog');
   const promoVideo = document.getElementById('promoVideo');
-  if (!dialog || typeof dialog.showModal !== 'function') return;
+
+  // Page videos load and play only while visible, and not behind the popup.
+  const observer = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (e.isIntersecting) e.target.play().catch(() => {});
+    else e.target.pause();
+  }), { threshold: 0.25 });
+  const startPageVideos = () => document.querySelectorAll('.video-frame video').forEach((v) => observer.observe(v));
+
+  if (!dialog || typeof dialog.showModal !== 'function') return startPageVideos();
 
   const PROMO_KEY = 'scikitrom_promo_seen_v1';
   let seen = false;
@@ -166,16 +176,22 @@ document.addEventListener('DOMContentLoaded', () => {
     try {
       localStorage.setItem(PROMO_KEY, '1');
     } catch {}
-    dialog.showModal();
-    if (promoVideo) {
-      promoVideo.muted = true;
-      promoVideo.play().catch(() => {});
-    }
+    // Wait for the web fonts (at most 1.5 s) so the popup does not shift.
+    Promise.race([document.fonts.ready, new Promise((done) => setTimeout(done, 1500))]).then(() => {
+      dialog.showModal();
+      if (promoVideo) {
+        promoVideo.muted = true;
+        promoVideo.play().catch(() => {});
+      }
+    });
+  } else {
+    startPageVideos();
   }
 
   dialog.addEventListener('close', () => {
     dialog.returnValue = '';
     if (promoVideo) promoVideo.pause();
+    startPageVideos();
   });
 
   if (!('closedBy' in HTMLDialogElement.prototype)) {

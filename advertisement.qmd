@@ -19,6 +19,10 @@ Applications are invited for one (1) position of Junior Research Fellow (JRF) / 
 
 **Application Deadline:** January 12, 2027, at 11:59 PM IST
 
+<div style="text-align: center; margin: 1.5rem 0;">
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfnuS5yjZh9qUCVd6g6YtR4cJAfS2ar7XWoFh37qxPPEt06vA/viewform" target="_blank" class="btn-custom">Apply via Google Form</a>
+</div>
+
 **Project Title:** π-DUST: Physics-Informed Data-driven Modeling and Uncertainty Quantification with application to Structural Twins
 
 **Principal Investigator:** Prof. Suparno Bhattacharyya
@@ -44,12 +48,8 @@ Upgradation to Senior Research Fellow (SRF): INR 42,000 per month + admissible H
 #### **Job Description**
 The selected candidate will contribute to π-DUST, a research program combining computational mechanics, structural dynamics, reduced-order modeling, machine learning, and uncertainty quantification for the development of structural digital twins. The work includes developing and validating computational models, contributing to publications, open-source software, and experiments, and pursuing industry-relevant solutions. Opportunities to engage with collaborators at institutions such as Texas A&M University and Penn State University are subject to collaboration arrangements.
 
-#### **Essential Qualifications**
-**I.** A First-Class B.Tech./B.E. (GATE qualified) or M.E./M.Tech./M.Sc. in Mechanical Engineering, Applied Mathematics, Applied Mechanics, Civil Engineering, Aerospace Engineering, Computational Engineering, or a related discipline.
-
-**II.** Knowledge of solid mechanics, structural dynamics, or finite element methods.
-
-**III.** The JRF position requires GATE, CSIR-UGC NET, or an equivalent ANRF-recognized national-level selection examination. Others may be considered for PA-I (not guaranteed).
+#### **Essential Qualification**
+A First-Class B.Tech./B.E. (GATE qualified) or M.E./M.Tech./M.Sc. in Mechanical Engineering, Applied Mathematics, Applied Mechanics, Civil Engineering, Aerospace Engineering, Computational Engineering, or a related discipline, with knowledge of solid mechanics, structural dynamics, or finite element methods. JRF requires GATE, CSIR-UGC NET or an equivalent ANRF-recognized national-level selection examination. Others may be considered for PA-I (not guaranteed).
 
 #### **Desirable Qualifications**
 **I.** Above 8.0 GPA or equivalent in Bachelor's and Master's degrees.
@@ -105,7 +105,6 @@ Minimum qualification does not guarantee an interview. Shortlisting will be base
 
 <br>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
-<a href="https://docs.google.com/forms/d/e/1FAIpQLSfnuS5yjZh9qUCVd6g6YtR4cJAfS2ar7XWoFh37qxPPEt06vA/viewform" target="_blank" class="btn-custom">Apply via Google Form</a>
 <a href="https://www.linkedin.com/posts/suparnob_pi-dustrecruitment-ugcPost-7541151386332434432-cJjx/" target="_blank" class="btn-custom">📄 View Official Advertisement (LinkedIn)</a>
 </div>
 

@@ -31,7 +31,7 @@ format:
 ::: {.paper-links}
 [Published Paper (Wiley DOI)](https://doi.org/10.1002/cae.70298){.btn-custom}
 [GitHub Repository](https://github.com/suparnob100/scikit-rom){.btn-custom}
-[Documentation](https://scikitrom.github.io/){.btn-custom}
+[Documentation](https://suparnob100.github.io/scikit-rom/){.btn-custom}
 [Citation (BibTeX)](#how-to-cite){.btn-custom}
 :::
 
@@ -56,7 +56,7 @@ format:
 
 ## Abstract
 
-Projection-based reduced-order model (ROM) is widely adopted to accelerate computationally intensive, parameterized engineering simulations. However, most existing software obscures the multi-stage ROM workflow, encompassing snapshot generation, POD basis computation, Galerkin projection, offline–online decomposition, hyper-reduction, and error analysis, either behind high-level abstractions or within compiled solver infrastructures, making inspection and modification difficult. This paper introduces scikit-rom, an open-source Python package that fully implements the intrusive ROM workflow in a transparent, notebook-friendly format. Built atop the lightweight finite element library scikit-fem, scikit-rom offers modular problem templates, tools for snapshot generation, reduced-basis construction, assembly of elementwise reduced operators, online ROM solution, multiple hyper-reduction techniques (Discrete Empirical Interpolation Method, Energy-Conserving Sampling and Weighting, and Empirical Cubature Method), as well as integrated error reporting—all within a unified workflow. Four illustrative examples are provided—covering both linear and nonlinear, static and transient, heat transfer and solid mechanics problems—to demonstrate the workflow; Galerkin ROM results are benchmarked against libROM/pylibROM and a separate MFEM discretization. With every step exposed as readable Python code, the library is well suited both for research prototyping and for graduate-level teaching in model reduction. The project is developed openly, with source and examples at [github.com/suparnob100/scikit-rom](https://github.com/suparnob100/scikit-rom) and documentation at [scikitrom.github.io](https://scikitrom.github.io/).
+Projection-based reduced-order model (ROM) is widely adopted to accelerate computationally intensive, parameterized engineering simulations. However, most existing software obscures the multi-stage ROM workflow, encompassing snapshot generation, POD basis computation, Galerkin projection, offline–online decomposition, hyper-reduction, and error analysis, either behind high-level abstractions or within compiled solver infrastructures, making inspection and modification difficult. This paper introduces scikit-rom, an open-source Python package that fully implements the intrusive ROM workflow in a transparent, notebook-friendly format. Built atop the lightweight finite element library scikit-fem, scikit-rom offers modular problem templates, tools for snapshot generation, reduced-basis construction, assembly of elementwise reduced operators, online ROM solution, multiple hyper-reduction techniques (Discrete Empirical Interpolation Method, Energy-Conserving Sampling and Weighting, and Empirical Cubature Method), as well as integrated error reporting—all within a unified workflow. Four illustrative examples are provided—covering both linear and nonlinear, static and transient, heat transfer and solid mechanics problems—to demonstrate the workflow; Galerkin ROM results are benchmarked against libROM/pylibROM and a separate MFEM discretization. With every step exposed as readable Python code, the library is well suited both for research prototyping and for graduate-level teaching in model reduction. The project is developed openly, with source and examples at [github.com/suparnob100/scikit-rom](https://github.com/suparnob100/scikit-rom) and documentation at [scikitrom.github.io](https://suparnob100.github.io/scikit-rom/).
 
 ## Technical Overview
 
@@ -96,7 +96,7 @@ Install the release described in the paper:
 pip install "git+https://github.com/suparnob100/scikit-rom@v1.0.0-beta"
 ```
 
-The [scikit-rom GitHub repository](https://github.com/suparnob100/scikit-rom) contains the source code and example notebooks. The [v1 documentation](https://scikitrom.github.io/v1/) covers the paper release, and the [scikit-rom documentation site](https://scikitrom.github.io/) covers the current release.
+The [scikit-rom GitHub repository](https://github.com/suparnob100/scikit-rom) contains the source code and example notebooks. The [v1 documentation](https://scikitrom.github.io/v1/) covers the paper release, and the [scikit-rom documentation site](https://suparnob100.github.io/scikit-rom/) covers the current release.
 
 ### Tutorial Video
 

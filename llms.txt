@@ -7,7 +7,7 @@
 - [scikit-rom paper page](https://suparnobhattacharyya.github.io/scikit-rom/): Abstract, methods, quick start, FAQ, and citation for "scikit-rom: An Open-Source Python Platform for Teaching and Prototyping Projection-Based Reduced-Order Model" by Suparno Bhattacharyya, Ali Syed, Jian Tao, and Jean C. Ragusa, Computer Applications in Engineering Education, 34(6), e70298, 2026.
 - [Published article (Wiley)](https://doi.org/10.1002/cae.70298): Version of record, DOI 10.1002/cae.70298.
 - [scikit-rom source code](https://github.com/suparnob100/scikit-rom): GitHub repository. Release v1.0.0-beta corresponds to the paper; v2.0.0 adds GNAT and scikit-rom Studio.
-- [scikit-rom documentation](https://scikitrom.github.io/): Documentation site.
+- [scikit-rom documentation](https://suparnob100.github.io/scikit-rom/): Documentation site.
 - [arXiv preprint](https://arxiv.org/abs/2608.04960): Preprint arXiv:2608.04960.
 
 ## Research

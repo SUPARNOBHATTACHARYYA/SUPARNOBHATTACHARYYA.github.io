@@ -4,6 +4,7 @@ project:
     - curved-beam/**
     - robots.txt
     - llms.txt
+    - googleb8e4980bac8e9d55.html
   post-render: tools/clean-sitemap.lua
   output-dir: docs
 
